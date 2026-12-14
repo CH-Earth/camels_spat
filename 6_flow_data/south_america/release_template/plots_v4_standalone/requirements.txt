@@ -1,0 +1,5 @@
+numpy
+pandas>=2
+matplotlib
+jupyterlab
+ipykernel

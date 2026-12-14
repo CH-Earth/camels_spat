@@ -5,6 +5,15 @@ For a description of the data set, processing steps and other hopefully helpful 
 
 To access the data, see here (and check the README on the data repository for download help, particularly about the sizes of various data set components and how to include/exclude these from downloads): https://dx.doi.org/10.20383/103.01216
 
+## South America discharge adaptation
+
+The South America discharge readers, curation rules, saved decisions, and
+regression fixtures are maintained in [6_flow_data/south_america](6_flow_data/south_america/README.md).
+They reproduce the independent v4 collection from original local provider data.
+Use `python 6_flow_data/run_south_america.py check` for preflight and see that
+guide for rebuilding, tests, data paths, and metadata generation. Generated
+observations stay outside the code repository under `../processing_data/`.
+
 ## Issues and questions
 If you are looking to use the CAMELS-SPAT data and want to know about potential pitfalls, please see the list of currently known issues here: https://github.com/CH-Earth/camels_spat/issues/42
 

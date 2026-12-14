@@ -1,0 +1,22 @@
+{
+  "version": "ons_river_and_naturalized_exclude_operational_v2",
+  "ONS": {
+    "allowed_products": [
+      {
+        "family": "fluviometric_daily",
+        "value_column": "val_vazaomedia",
+        "data_type": "ordinary total river discharge"
+      },
+      {
+        "family": "reservoir_daily",
+        "value_column": "val_vazaonatural",
+        "data_type": "naturalized streamflow"
+      }
+    ],
+    "exclude_operational_and_incremental_component_products": true,
+    "applied_before_availability_and_duplicates": true,
+    "original_downloads_preserved": true
+  },
+  "reservoir_influence_does_not_exclude_river_gauges": true,
+  "other_sources": "Existing daily and native product scope retained"
+}

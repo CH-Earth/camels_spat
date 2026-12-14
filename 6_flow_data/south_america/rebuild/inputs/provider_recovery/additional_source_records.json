@@ -1,0 +1,134 @@
+[
+  {
+    "source_station_key": "local_datasets|FIUNA:published_record:Puerto_de_Asuncion",
+    "station_id": "FIUNA:published_record:Puerto_de_Asuncion",
+    "dataset_group": "local_datasets",
+    "source": "FIUNA",
+    "station_code": "Puerto_de_Asuncion",
+    "national_station_code": "",
+    "station_name": "Puerto de Asuncion",
+    "country": "Paraguay",
+    "latitude": "-25.275907",
+    "longitude": "-57.640614",
+    "drainage_area_km2": "",
+    "river": "",
+    "coordinate_source": "DMH official Ysyry Puerto Asuncion station metadata",
+    "coordinate_datum": "Not explicitly reported",
+    "source_identifier_type": "Published record label; no official gauge code reported",
+    "reported_station_code": "",
+    "data_recovery_date": "2026-11-28",
+    "source_inventory_metadata_json": "[{\"inventory_file\": \"v2/inputs/provider_recovery/newly_downloaded_records.csv\", \"metadata\": {\"source_station_key\": \"FIUNA:published_record:Puerto_de_Asuncion\", \"original_station_code\": \"\", \"station_name\": \"Puerto de Asuncion\", \"country\": \"Paraguay\", \"main_source\": \"FIUNA\", \"latitude\": \"-25.275907\", \"longitude\": \"-57.640614\", \"coordinate_source\": \"DMH official Ysyry Puerto Asuncion station metadata\", \"drainage_area_km2\": \"\", \"timestep\": \"daily\", \"first_valid_observation\": \"1904-01-01\", \"last_valid_observation\": \"2026-08-12\", \"valid_measurement_days\": \"44785\", \"valid_measurement_days_from_1980\": \"17026\", \"effective_years\": \"122.61464750171116\", \"availability_passes\": \"True\", \"valid_data_in_2026\": \"True\", \"product\": \"provider_published_rating_curve_discharge\", \"daily_mean_not_assumed\": \"True\", \"data_file\": \"timeseries/daily/FIUNA/Asuncion_provider_published_daily_discharge.csv.gz\", \"source_url\": \"https://www.ing.una.py/FIUNA3/?p=88130\", \"notes\": \"Imported into v2 recovery inputs; publisher-calculated river discharge, daily averaging unspecified.\"}}]",
+    "coordinate_variants_json": "[]",
+    "coordinate_conflict": false,
+    "inventory_files_json": "[\"v2/inputs/provider_recovery/newly_downloaded_records.csv\"]",
+    "source_files_json": "[\"v2/inputs/provider_recovery/timeseries/daily/FIUNA/Asuncion_provider_published_daily_discharge.csv.gz\"]",
+    "series_definitions_json": "[]",
+    "_base_jobs": [],
+    "_new_jobs": [
+      {
+        "path": "package:provider_recovery/timeseries/daily/FIUNA/Asuncion_provider_published_daily_discharge.csv.gz",
+        "product": "provider_published_rating_curve_discharge",
+        "grain": "daily",
+        "date_column": "date",
+        "value_column": "discharge_m3_s",
+        "missing_values": [
+          -9999,
+          -999,
+          -99
+        ],
+        "assessment_cutoff": "2026-11-28",
+        "published_daily_statistic": "Not documented; daily mean is not assumed",
+        "source_url": "https://www.ing.una.py/FIUNA3/?p=88130",
+        "nonnegative_discharge_only": true
+      }
+    ]
+  },
+  {
+    "source_station_key": "local_datasets|MADES_SIAGUA:station:2000086260",
+    "station_id": "MADES_SIAGUA:station:2000086260",
+    "dataset_group": "local_datasets",
+    "source": "MADES_SIAGUA",
+    "station_code": "2000086260",
+    "national_station_code": "2000086260",
+    "station_name": "Villa Florida",
+    "country": "Paraguay",
+    "latitude": "-26.403361",
+    "longitude": "-57.129472",
+    "drainage_area_km2": "",
+    "river": "",
+    "coordinate_source": "Publisher structured station metadata",
+    "coordinate_datum": "Not explicitly reported",
+    "source_identifier_type": "SIAGUA reported station identifier",
+    "reported_station_code": "2000086260",
+    "data_recovery_date": "2026-11-28",
+    "source_inventory_metadata_json": "[{\"inventory_file\": \"v2/inputs/provider_recovery/newly_downloaded_records.csv\", \"metadata\": {\"source_station_key\": \"MADES_SIAGUA:station:2000086260\", \"original_station_code\": \"2000086260\", \"station_name\": \"Villa Florida\", \"country\": \"Paraguay\", \"main_source\": \"MADES_SIAGUA\", \"latitude\": \"-26.403361\", \"longitude\": \"-57.129472\", \"coordinate_source\": \"Publisher structured station metadata\", \"drainage_area_km2\": \"\", \"timestep\": \"daily\", \"first_valid_observation\": \"2021-11-28\", \"last_valid_observation\": \"2026-11-28\", \"valid_measurement_days\": \"1598\", \"valid_measurement_days_from_1980\": \"1598\", \"effective_years\": \"4.375085557837098\", \"availability_passes\": \"True\", \"valid_data_in_2026\": \"True\", \"product\": \"provider_published_calculated_discharge\", \"daily_mean_not_assumed\": \"True\", \"data_file\": \"timeseries/daily/MADES_SIAGUA/Q_2000086260_Villa_Florida_daily.csv.gz\", \"source_url\": \"https://siaguapy.mades.gov.py/historico-datos/38/villa-florida\", \"notes\": \"Imported into v2 recovery inputs; publisher-calculated river discharge, daily averaging unspecified.\"}}]",
+    "coordinate_variants_json": "[]",
+    "coordinate_conflict": false,
+    "inventory_files_json": "[\"v2/inputs/provider_recovery/newly_downloaded_records.csv\"]",
+    "source_files_json": "[\"v2/inputs/provider_recovery/timeseries/daily/MADES_SIAGUA/Q_2000086260_Villa_Florida_daily.csv.gz\"]",
+    "series_definitions_json": "[]",
+    "_base_jobs": [],
+    "_new_jobs": [
+      {
+        "path": "package:provider_recovery/timeseries/daily/MADES_SIAGUA/Q_2000086260_Villa_Florida_daily.csv.gz",
+        "product": "provider_published_calculated_discharge",
+        "grain": "daily",
+        "date_column": "date",
+        "value_column": "discharge_m3_s",
+        "missing_values": [
+          -9999,
+          -999,
+          -99
+        ],
+        "assessment_cutoff": "2026-11-28",
+        "published_daily_statistic": "Not documented; daily mean is not assumed",
+        "source_url": "https://siaguapy.mades.gov.py/historico-datos/38/villa-florida",
+        "nonnegative_discharge_only": true
+      }
+    ]
+  },
+  {
+    "source_station_key": "local_datasets|MADES_SIAGUA:station:2000086259",
+    "station_id": "MADES_SIAGUA:station:2000086259",
+    "dataset_group": "local_datasets",
+    "source": "MADES_SIAGUA",
+    "station_code": "2000086259",
+    "national_station_code": "2000086259",
+    "station_name": "Yuty",
+    "country": "Paraguay",
+    "latitude": "-26.715513",
+    "longitude": "-56.281186",
+    "drainage_area_km2": "",
+    "river": "",
+    "coordinate_source": "Publisher structured station metadata",
+    "coordinate_datum": "Not explicitly reported",
+    "source_identifier_type": "SIAGUA reported station identifier",
+    "reported_station_code": "2000086259",
+    "data_recovery_date": "2026-11-28",
+    "source_inventory_metadata_json": "[{\"inventory_file\": \"v2/inputs/provider_recovery/newly_downloaded_records.csv\", \"metadata\": {\"source_station_key\": \"MADES_SIAGUA:station:2000086259\", \"original_station_code\": \"2000086259\", \"station_name\": \"Yuty\", \"country\": \"Paraguay\", \"main_source\": \"MADES_SIAGUA\", \"latitude\": \"-26.715513\", \"longitude\": \"-56.281186\", \"coordinate_source\": \"Publisher structured station metadata\", \"drainage_area_km2\": \"\", \"timestep\": \"daily\", \"first_valid_observation\": \"2021-11-28\", \"last_valid_observation\": \"2026-11-28\", \"valid_measurement_days\": \"1667\", \"valid_measurement_days_from_1980\": \"1667\", \"effective_years\": \"4.563997262149213\", \"availability_passes\": \"True\", \"valid_data_in_2026\": \"True\", \"product\": \"provider_published_calculated_discharge\", \"daily_mean_not_assumed\": \"True\", \"data_file\": \"timeseries/daily/MADES_SIAGUA/Q_2000086259_Yuty_daily.csv.gz\", \"source_url\": \"https://siaguapy.mades.gov.py/historico-datos/37/yuty\", \"notes\": \"Imported into v2 recovery inputs; publisher-calculated river discharge, daily averaging unspecified.\"}}]",
+    "coordinate_variants_json": "[]",
+    "coordinate_conflict": false,
+    "inventory_files_json": "[\"v2/inputs/provider_recovery/newly_downloaded_records.csv\"]",
+    "source_files_json": "[\"v2/inputs/provider_recovery/timeseries/daily/MADES_SIAGUA/Q_2000086259_Yuty_daily.csv.gz\"]",
+    "series_definitions_json": "[]",
+    "_base_jobs": [],
+    "_new_jobs": [
+      {
+        "path": "package:provider_recovery/timeseries/daily/MADES_SIAGUA/Q_2000086259_Yuty_daily.csv.gz",
+        "product": "provider_published_calculated_discharge",
+        "grain": "daily",
+        "date_column": "date",
+        "value_column": "discharge_m3_s",
+        "missing_values": [
+          -9999,
+          -999,
+          -99
+        ],
+        "assessment_cutoff": "2026-11-28",
+        "published_daily_statistic": "Not documented; daily mean is not assumed",
+        "source_url": "https://siaguapy.mades.gov.py/historico-datos/37/yuty",
+        "nonnegative_discharge_only": true
+      }
+    ]
+  }
+]

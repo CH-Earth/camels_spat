@@ -1,0 +1,219 @@
+table,column,description,unit
+daily/stations.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+daily/stations.csv,name,Name reported by the selected metadata source.,text
+daily/stations.csv,country,Station country or territory.,text
+daily/stations.csv,latitude,Selected reported latitude; source datum is preserved separately.,degrees
+daily/stations.csv,longitude,Selected reported longitude; source datum is preserved separately.,degrees
+daily/stations.csv,main_source,Chosen provider for the station metadata and availability.,text
+daily/stations.csv,source_station_id,Original identifier in this provider or catalogue; leading zeros retained.,text
+daily/stations.csv,reported_station_code,Separate reported code when available; may differ from catalogue ID.,text
+daily/stations.csv,national_station_id,Reported national-system identifier when available.,text
+daily/stations.csv,identifier_type,Source description of the identifier and coding-system limitations.,text
+daily/stations.csv,source_id_aliases,"Reported identifier aliases, retained separately from the primary ID.",text
+daily/stations.csv,original_provider,"Reported original producing agency/operator, where established.",text
+daily/stations.csv,river,Source-reported river name.,text
+daily/stations.csv,elevation_m,Source-reported station elevation; blank if not supplied.,m
+daily/stations.csv,drainage_area_km2,Selected source-reported drainage area; simulated areas were not substituted.,km2
+daily/stations.csv,station_type,Station type reported in the selected source metadata.,text
+daily/stations.csv,is_virtual_station,Virtual status when explicitly supplied by INA; blank otherwise.,boolean/text
+daily/stations.csv,inventory_status,Provider-reported operational status; independent of current-year observations.,text
+daily/stations.csv,has_data_in_2026,Whether the main source has a valid measured date in 2026.,boolean
+daily/stations.csv,timestep,Independent daily or subdaily dataset.,text
+daily/stations.csv,start_date,First valid measured date in the selected source and timestep.,date
+daily/stations.csv,end_date,Last valid measured date in the selected source and timestep.,date
+daily/stations.csv,start_year,Calendar year of the first valid measurement.,year
+daily/stations.csv,end_year,Calendar year of the last valid measurement.,year
+daily/stations.csv,valid_measured_days,Distinct valid measured dates; products from the same chosen source are counted once per date.,days
+daily/stations.csv,effective_years,Valid measured dates divided by 365.25.,years
+daily/stations.csv,years_with_data,Number of calendar years containing at least one valid measured date.,years
+daily/stations.csv,record_span_years,Inclusive first-to-last date span divided by 365.25.,years
+daily/stations.csv,valid_coverage_pct,"Valid measured dates divided by inclusive first-to-last span, multiplied by 100.",percent
+daily/stations.csv,valid_measured_days_from_1980,Distinct valid measured dates on or after 1980-01-01.,days
+daily/stations.csv,longest_internal_gap_days,Longest run of unmeasured dates between first and last measurement.,days
+daily/stations.csv,years_ge_10pct,"Calendar years with at least 10 percent of actual calendar dates measured, accounting for leap years.",years
+daily/stations.csv,years_ge_20pct,"Calendar years with at least 20 percent of actual calendar dates measured, accounting for leap years.",years
+daily/stations.csv,years_ge_80pct,"Calendar years with at least 80 percent of actual calendar dates measured, accounting for leap years.",years
+daily/stations.csv,years_ge_90pct,"Calendar years with at least 90 percent of actual calendar dates measured, accounting for leap years.",years
+daily/stations.csv,years_ge_95pct,"Calendar years with at least 95 percent of actual calendar dates measured, accounting for leap years.",years
+daily/stations.csv,years_100pct,"Calendar years with every calendar date measured, including leap days.",years
+daily/stations.csv,longest_run_ge_90pct_years,Longest consecutive run of calendar years with at least 90 percent of dates measured.,years
+daily/stations.csv,aggregation_types,Documented aggregation labels among the main provider products; unspecified means unconfirmed.,text
+daily/stations.csv,flow_types,Ordinary river discharge and/or naturalized discharge among main products.,text
+daily/stations.csv,product_count,Number of preserved products from the main provider in this timestep.,products
+daily/stations.csv,coordinate_datum,Source-reported coordinate datum; blank means not established here.,text
+daily/stations.csv,coordinate_source,Source reference or inventory filename for the chosen coordinates.,text
+daily/stations.csv,coordinate_reference_url,Published coordinate catalogue URL where available.,URL
+daily/stations.csv,coordinate_check_needed,Existing flag for coordinate/datum uncertainty requiring outlet inspection.,boolean
+daily/stations.csv,coordinate_note,Description of existing coordinate uncertainty.,text
+daily/stations.csv,coordinate_alternatives_json,Original provider positions and coordinate variants associated with this identity.,JSON
+daily/stations.csv,drainage_area_alternatives_json,"Published alternative areas with units, kind, source and reference.",JSON
+daily/stations.csv,absorbed_sources,Providers absorbed into the selected station identity.,text
+daily/stations.csv,absorbed_station_ids,"Original IDs of absorbed records, aligned with absorbed_sources.",text
+daily/stations.csv,absorbed_names,Original names of absorbed records.,text
+daily/stations.csv,absorbed_latitudes,Original primary latitudes of absorbed records.,degrees/text
+daily/stations.csv,absorbed_longitudes,Original primary longitudes of absorbed records.,degrees/text
+daily/stations.csv,absorbed_drainage_areas_km2,Original reported areas of absorbed records; missing entries remain blank.,km2/text
+daily/stations.csv,absorbed_metadata_json,"Compact final metadata of all absorbed records, including original identifiers, coordinates, periods and date counts.",JSON
+subdaily/stations.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+subdaily/stations.csv,name,Name reported by the selected metadata source.,text
+subdaily/stations.csv,country,Station country or territory.,text
+subdaily/stations.csv,latitude,Selected reported latitude; source datum is preserved separately.,degrees
+subdaily/stations.csv,longitude,Selected reported longitude; source datum is preserved separately.,degrees
+subdaily/stations.csv,main_source,Chosen provider for the station metadata and availability.,text
+subdaily/stations.csv,source_station_id,Original identifier in this provider or catalogue; leading zeros retained.,text
+subdaily/stations.csv,reported_station_code,Separate reported code when available; may differ from catalogue ID.,text
+subdaily/stations.csv,national_station_id,Reported national-system identifier when available.,text
+subdaily/stations.csv,identifier_type,Source description of the identifier and coding-system limitations.,text
+subdaily/stations.csv,source_id_aliases,"Reported identifier aliases, retained separately from the primary ID.",text
+subdaily/stations.csv,original_provider,"Reported original producing agency/operator, where established.",text
+subdaily/stations.csv,river,Source-reported river name.,text
+subdaily/stations.csv,elevation_m,Source-reported station elevation; blank if not supplied.,m
+subdaily/stations.csv,drainage_area_km2,Selected source-reported drainage area; simulated areas were not substituted.,km2
+subdaily/stations.csv,station_type,Station type reported in the selected source metadata.,text
+subdaily/stations.csv,is_virtual_station,Virtual status when explicitly supplied by INA; blank otherwise.,boolean/text
+subdaily/stations.csv,inventory_status,Provider-reported operational status; independent of current-year observations.,text
+subdaily/stations.csv,has_data_in_2026,Whether the main source has a valid measured date in 2026.,boolean
+subdaily/stations.csv,timestep,Independent daily or subdaily dataset.,text
+subdaily/stations.csv,start_date,First valid measured date in the selected source and timestep.,date
+subdaily/stations.csv,end_date,Last valid measured date in the selected source and timestep.,date
+subdaily/stations.csv,start_year,Calendar year of the first valid measurement.,year
+subdaily/stations.csv,end_year,Calendar year of the last valid measurement.,year
+subdaily/stations.csv,valid_measured_days,Distinct valid measured dates; products from the same chosen source are counted once per date.,days
+subdaily/stations.csv,effective_years,Valid measured dates divided by 365.25.,years
+subdaily/stations.csv,years_with_data,Number of calendar years containing at least one valid measured date.,years
+subdaily/stations.csv,record_span_years,Inclusive first-to-last date span divided by 365.25.,years
+subdaily/stations.csv,valid_coverage_pct,"Valid measured dates divided by inclusive first-to-last span, multiplied by 100.",percent
+subdaily/stations.csv,valid_measured_days_from_1980,Distinct valid measured dates on or after 1980-01-01.,days
+subdaily/stations.csv,longest_internal_gap_days,Longest run of unmeasured dates between first and last measurement.,days
+subdaily/stations.csv,years_ge_10pct,"Calendar years with at least 10 percent of actual calendar dates measured, accounting for leap years.",years
+subdaily/stations.csv,years_ge_20pct,"Calendar years with at least 20 percent of actual calendar dates measured, accounting for leap years.",years
+subdaily/stations.csv,years_ge_80pct,"Calendar years with at least 80 percent of actual calendar dates measured, accounting for leap years.",years
+subdaily/stations.csv,years_ge_90pct,"Calendar years with at least 90 percent of actual calendar dates measured, accounting for leap years.",years
+subdaily/stations.csv,years_ge_95pct,"Calendar years with at least 95 percent of actual calendar dates measured, accounting for leap years.",years
+subdaily/stations.csv,years_100pct,"Calendar years with every calendar date measured, including leap days.",years
+subdaily/stations.csv,longest_run_ge_90pct_years,Longest consecutive run of calendar years with at least 90 percent of dates measured.,years
+subdaily/stations.csv,aggregation_types,Documented aggregation labels among the main provider products; unspecified means unconfirmed.,text
+subdaily/stations.csv,flow_types,Ordinary river discharge and/or naturalized discharge among main products.,text
+subdaily/stations.csv,product_count,Number of preserved products from the main provider in this timestep.,products
+subdaily/stations.csv,coordinate_datum,Source-reported coordinate datum; blank means not established here.,text
+subdaily/stations.csv,coordinate_source,Source reference or inventory filename for the chosen coordinates.,text
+subdaily/stations.csv,coordinate_reference_url,Published coordinate catalogue URL where available.,URL
+subdaily/stations.csv,coordinate_check_needed,Existing flag for coordinate/datum uncertainty requiring outlet inspection.,boolean
+subdaily/stations.csv,coordinate_note,Description of existing coordinate uncertainty.,text
+subdaily/stations.csv,coordinate_alternatives_json,Original provider positions and coordinate variants associated with this identity.,JSON
+subdaily/stations.csv,drainage_area_alternatives_json,"Published alternative areas with units, kind, source and reference.",JSON
+subdaily/stations.csv,absorbed_sources,Providers absorbed into the selected station identity.,text
+subdaily/stations.csv,absorbed_station_ids,"Original IDs of absorbed records, aligned with absorbed_sources.",text
+subdaily/stations.csv,absorbed_names,Original names of absorbed records.,text
+subdaily/stations.csv,absorbed_latitudes,Original primary latitudes of absorbed records.,degrees/text
+subdaily/stations.csv,absorbed_longitudes,Original primary longitudes of absorbed records.,degrees/text
+subdaily/stations.csv,absorbed_drainage_areas_km2,Original reported areas of absorbed records; missing entries remain blank.,km2/text
+subdaily/stations.csv,absorbed_metadata_json,"Compact final metadata of all absorbed records, including original identifiers, coordinates, periods and date counts.",JSON
+daily/products.csv,product_id,Stable product identifier retained from the verified product inventory.,text
+daily/products.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+daily/products.csv,source,Provider of this specific discharge product.,text
+daily/products.csv,source_station_id,Original identifier in this provider or catalogue; leading zeros retained.,text
+daily/products.csv,source_role,main for chosen provider; absorbed for preserved alternative provider.,text
+daily/products.csv,selected_by_user,True for an explicitly chosen product; other main products remain separate.,boolean
+daily/products.csv,product_name,Original product/configuration label.,text
+daily/products.csv,aggregation,"daily_mean, daily_minimum, daily_maximum, instantaneous or unspecified.",text
+daily/products.csv,flow_type,river_discharge or naturalized.,text
+daily/products.csv,unit,Discharge unit of the published product.,m3/s
+daily/products.csv,valid_measured_days,Distinct valid measured dates; products from the same chosen source are counted once per date.,days
+daily/products.csv,row_count,Number of rows in the unchanged published discharge CSV.,rows
+daily/products.csv,data_path,Discharge file path relative to the daily/subdaily folder.,path
+daily/products.csv,valid_dates_path,Final valid-date companion path relative to the daily/subdaily folder.,path
+daily/products.csv,data_sha256,SHA-256 of the unchanged published discharge file.,SHA-256
+daily/products.csv,valid_dates_sha256,SHA-256 of the product valid-date mask.,SHA-256
+daily/products.csv,original_filename,"Original provider or source-extraction filename, for provenance.",text
+daily/products.csv,source_url,Original published data URL where recorded.,URL
+daily/products.csv,nonnegative_only,True when this product assessment excluded negative Q; False retains the original source-specific policy.,boolean
+daily/products.csv,missing_values_json,Declared missing-value sentinels excluded from this product assessment.,JSON
+subdaily/products.csv,product_id,Stable product identifier retained from the verified product inventory.,text
+subdaily/products.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+subdaily/products.csv,source,Provider of this specific discharge product.,text
+subdaily/products.csv,source_station_id,Original identifier in this provider or catalogue; leading zeros retained.,text
+subdaily/products.csv,source_role,main for chosen provider; absorbed for preserved alternative provider.,text
+subdaily/products.csv,selected_by_user,True for an explicitly chosen product; other main products remain separate.,boolean
+subdaily/products.csv,product_name,Original product/configuration label.,text
+subdaily/products.csv,aggregation,"daily_mean, daily_minimum, daily_maximum, instantaneous or unspecified.",text
+subdaily/products.csv,flow_type,river_discharge or naturalized.,text
+subdaily/products.csv,unit,Discharge unit of the published product.,m3/s
+subdaily/products.csv,valid_measured_days,Distinct valid measured dates; products from the same chosen source are counted once per date.,days
+subdaily/products.csv,row_count,Number of rows in the unchanged published discharge CSV.,rows
+subdaily/products.csv,data_path,Discharge file path relative to the daily/subdaily folder.,path
+subdaily/products.csv,valid_dates_path,Final valid-date companion path relative to the daily/subdaily folder.,path
+subdaily/products.csv,data_sha256,SHA-256 of the unchanged published discharge file.,SHA-256
+subdaily/products.csv,valid_dates_sha256,SHA-256 of the product valid-date mask.,SHA-256
+subdaily/products.csv,original_filename,"Original provider or source-extraction filename, for provenance.",text
+subdaily/products.csv,source_url,Original published data URL where recorded.,URL
+subdaily/products.csv,nonnegative_only,True when this product assessment excluded negative Q; False retains the original source-specific policy.,boolean
+subdaily/products.csv,missing_values_json,Declared missing-value sentinels excluded from this product assessment.,JSON
+delineation/stations.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+delineation/stations.csv,latitude,Selected reported latitude; source datum is preserved separately.,degrees
+delineation/stations.csv,longitude,Selected reported longitude; source datum is preserved separately.,degrees
+delineation/stations.csv,name,Name reported by the selected metadata source.,text
+delineation/stations.csv,country,Station country or territory.,text
+delineation/stations.csv,main_source,Chosen provider for the station metadata and availability.,text
+delineation/stations.csv,drainage_area_km2,Selected source-reported drainage area; simulated areas were not substituted.,km2
+delineation/station_metadata.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+delineation/station_metadata.csv,latitude,Selected reported latitude; source datum is preserved separately.,degrees
+delineation/station_metadata.csv,longitude,Selected reported longitude; source datum is preserved separately.,degrees
+delineation/station_metadata.csv,name,Name reported by the selected metadata source.,text
+delineation/station_metadata.csv,country,Station country or territory.,text
+delineation/station_metadata.csv,main_source,Chosen provider for the station metadata and availability.,text
+delineation/station_metadata.csv,drainage_area_km2,Selected source-reported drainage area; simulated areas were not substituted.,km2
+delineation/station_metadata.csv,source_station_id,Original identifier in this provider or catalogue; leading zeros retained.,text
+delineation/station_metadata.csv,metadata_timestep,Daily or subdaily station row supplying the chosen outlet metadata.,text
+delineation/station_metadata.csv,daily_station_id,"Linked daily catalogue ID, if the outlet qualifies as daily.",text
+delineation/station_metadata.csv,subdaily_station_id,"Linked subdaily catalogue ID, if the outlet qualifies as subdaily.",text
+delineation/station_metadata.csv,has_daily,Outlet has an independently qualified daily station entry.,boolean
+delineation/station_metadata.csv,has_subdaily,Outlet has an independently qualified subdaily station entry.,boolean
+delineation/station_metadata.csv,coordinate_datum,Source-reported coordinate datum; blank means not established here.,text
+delineation/station_metadata.csv,coordinate_source,Source reference or inventory filename for the chosen coordinates.,text
+delineation/station_metadata.csv,coordinate_check_needed,Existing flag for coordinate/datum uncertainty requiring outlet inspection.,boolean
+delineation/station_metadata.csv,all_source_metadata_json,"Final source metadata from both timestep catalogues, including all retained coordinates, areas and source identities.",JSON
+delineation/station_crosswalk.csv,timestep,Independent daily or subdaily dataset.,text
+delineation/station_crosswalk.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+delineation/station_crosswalk.csv,delineation_site_id,Unique outlet ID linking a timestep-specific station to the spatial catalogue.,text
+delineation/station_crosswalk.csv,metadata_selected,True for the input row supplying the outlet main coordinates and metadata.,boolean
+delineation/data_availability.csv,site_id,Public station identifier; unique within the corresponding catalogue.,text
+delineation/data_availability.csv,latitude,Selected reported latitude; source datum is preserved separately.,degrees
+delineation/data_availability.csv,longitude,Selected reported longitude; source datum is preserved separately.,degrees
+delineation/data_availability.csv,name,Name reported by the selected metadata source.,text
+delineation/data_availability.csv,country,Station country or territory.,text
+delineation/data_availability.csv,main_source,Chosen provider for the station metadata and availability.,text
+delineation/data_availability.csv,drainage_area_km2,Selected source-reported drainage area; simulated areas were not substituted.,km2
+delineation/data_availability.csv,valid_days_1980_2019,Distinct valid dates from the selected outlet source within 1980–2019.,days
+delineation/data_availability.csv,effective_years_1980_2019,Selected-outlet-source measured dates in 1980–2019 divided by 365.25.,years
+delineation/data_availability.csv,valid_days_1990_2019,Distinct valid dates from the selected outlet source within 1990–2019.,days
+delineation/data_availability.csv,effective_years_1990_2019,Selected-outlet-source measured dates in 1990–2019 divided by 365.25.,years
+delineation/data_availability.csv,valid_days_2000_2019,Distinct valid dates from the selected outlet source within 2000–2019.,days
+delineation/data_availability.csv,effective_years_2000_2019,Selected-outlet-source measured dates in 2000–2019 divided by 365.25.,years
+daily/products.csv,original_archive,Original source archive filename where recorded; does not require the archive to use v4.,text
+daily/products.csv,original_archive_sha256,SHA-256 of the original source archive where recorded.,SHA-256
+daily/products.csv,original_file_sha256,"SHA-256 of the original source file where recorded, distinct from the packaged-product hash.",SHA-256
+subdaily/products.csv,original_archive,Original source archive filename where recorded; does not require the archive to use v4.,text
+subdaily/products.csv,original_archive_sha256,SHA-256 of the original source archive where recorded.,SHA-256
+subdaily/products.csv,original_file_sha256,"SHA-256 of the original source file where recorded, distinct from the packaged-product hash.",SHA-256
+daily/stations_basic.csv,site_id,"Public station identifier, preserved from this timestep station catalogue.",text
+daily/stations_basic.csv,latitude,Latitude preserved from this timestep station catalogue. Source datum remains in the complete station file.,degrees
+daily/stations_basic.csv,longitude,Longitude preserved from this timestep station catalogue. Source datum remains in the complete station file.,degrees
+daily/stations_basic.csv,name,Display station name; embedded commas replaced with spaces for robust CSV import. The original name remains unchanged in the complete stations.csv file.,text
+daily/stations_basic.csv,country,Station country or territory.,text
+daily/stations_basic.csv,source,Selected provider from this timestep station catalogue; renamed from main_source.,text
+daily/stations_basic.csv,delineation_status,"Historical v1 status joined through the mixed-outlet crosswalk: READY, FAILED_VALIDATION, NOT_FINISHED, MIXED_RESULTS, NO_STATUS_RECORD, UNCONFIRMED_MATCH or NO_CATALOGUE_MATCH. Not independent validation of current coordinates.",text
+subdaily/stations_basic.csv,site_id,"Public station identifier, preserved from this timestep station catalogue.",text
+subdaily/stations_basic.csv,latitude,Latitude preserved from this timestep station catalogue. Source datum remains in the complete station file.,degrees
+subdaily/stations_basic.csv,longitude,Longitude preserved from this timestep station catalogue. Source datum remains in the complete station file.,degrees
+subdaily/stations_basic.csv,name,Display station name; embedded commas replaced with spaces for robust CSV import. The original name remains unchanged in the complete stations.csv file.,text
+subdaily/stations_basic.csv,country,Station country or territory.,text
+subdaily/stations_basic.csv,source,Selected provider from this timestep station catalogue; renamed from main_source.,text
+subdaily/stations_basic.csv,delineation_status,"Historical v1 status joined through the mixed-outlet crosswalk: READY, FAILED_VALIDATION, NOT_FINISHED, MIXED_RESULTS, NO_STATUS_RECORD, UNCONFIRMED_MATCH or NO_CATALOGUE_MATCH. Not independent validation of current coordinates.",text
+delineation/stations_basic.csv,site_id,"Public station identifier, preserved from the unique delineation outlet catalogue.",text
+delineation/stations_basic.csv,latitude,Latitude preserved from the unique delineation outlet catalogue. Source datum remains in the complete station file.,degrees
+delineation/stations_basic.csv,longitude,Longitude preserved from the unique delineation outlet catalogue. Source datum remains in the complete station file.,degrees
+delineation/stations_basic.csv,name,Display station name; embedded commas replaced with spaces for robust CSV import. The original name remains unchanged in the complete stations.csv file.,text
+delineation/stations_basic.csv,country,Station country or territory.,text
+delineation/stations_basic.csv,source,Selected provider of the unique delineation outlet metadata; renamed from main_source.,text
+delineation/stations_basic.csv,delineation_status,"Historical v1 status assigned to this outlet identity: READY, FAILED_VALIDATION, NOT_FINISHED, MIXED_RESULTS, NO_STATUS_RECORD, UNCONFIRMED_MATCH or NO_CATALOGUE_MATCH. Not new validation of current coordinates.",text

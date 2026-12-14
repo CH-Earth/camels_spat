@@ -1,0 +1,9 @@
+{
+  "version": "ina_daily_means_latest_native_v1",
+  "daily": "Published daily means only: INA variable 40",
+  "subdaily": "Latest nonempty version of each native/hourly INA series, classified as genuinely subdaily",
+  "same_product_versions": "Choose newest dated snapshot with valid dates in the requested timestep; otherwise retain the original available version",
+  "different_products_remain_separate": true,
+  "raw_files_preserved": true,
+  "manual_review_decisions_preserved_by_source_key_and_product_redirect": true
+}

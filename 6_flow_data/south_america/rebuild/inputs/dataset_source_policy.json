@@ -1,0 +1,22 @@
+{
+  "version": "national_local_only_v1",
+  "allowed_dataset_groups": [
+    "local_datasets"
+  ],
+  "excluded_dataset_groups": [
+    "camels",
+    "grdc"
+  ],
+  "excluded_source_prefixes": [
+    "CAMELS"
+  ],
+  "excluded_sources": [
+    "GRDC"
+  ],
+  "references_preserved_for_future_comparison": true,
+  "reference_sources_used_for_identity": false,
+  "coordinate_or_area_borrowing_from_references": false,
+  "availability_independent_by_timestep": true,
+  "duplicate_groups_rebuilt_from_local_sources_only": true,
+  "cr2_scope": "Separate CR2 national Chile discharge archive, not CAMELS-CL"
+}

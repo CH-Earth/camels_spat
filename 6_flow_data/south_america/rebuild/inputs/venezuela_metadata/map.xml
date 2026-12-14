@@ -1,0 +1,955 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:citoterms="http://purl.org/spar/cito/"
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+   xmlns:ore="http://www.openarchives.org/ore/terms/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs1="http://www.w3.org/2001/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/154_TORO_NEGRO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/641_EL_PALMAR.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/795_EL_ROSARIO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation">
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/382_LA_HAMACA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/73_HDA._VALERITA.csv"/>
+    <dcterms:type rdf:resource="http://www.hydroshare.org/terms/CompositeResource"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/810_CARARABO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/118_CANAGUAIMA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/666_MANZANARES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/280_SANTA_INES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/820_SAN_CARLOS-R.NEGRO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/750_PIE_DE_SALTO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/910_YEKUANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/50_PUENTE_JUNIN.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/510_SIERRA_AZUL.csv"/>
+        <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/672_EL_DESECHO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/43_PIE_DE_MONTE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/197_CHARCO_LARGO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/55_PENA_LARGA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/857_LAS_PALMAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/486_SITIO_DE_PRESA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/19_HDA._EL_CAPITAN.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/848_PLATANAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/705_BRUZUAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/202_ARISMENDI.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/912_CIUDAD_PIAROA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/541_HDA._SANTIAGO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/30_LA_CHORRERA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/440_LA_ESPINOSA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/301_PTE._NUEVO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/507_LA_HORMIGA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/747_EL_PERRO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/187_BAJO_NEGRO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/312_BARRANCAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/715_PUENTE_INTERNACIONAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/738_SOLANO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/316_ARENALES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/155_CARPINTERO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/786_SAN_LUIS.csv"/>
+    <rdf:type rdf:resource="http://www.openarchives.org/ore/terms/Aggregation"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/890_CAMAGUAN-SAMAN_GACHO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/165_PUENTE_MUCUCHACHI.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/157_QUEBRADA_SECA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/37_SAN_NICOLAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/805_PTE._ACHAGUAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/198_MANIROTE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/240_GUARIPA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/591_NUEVA_FLORIDA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/720_ELORZA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/460_HDA._TAZON.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/125_EJIDO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/686_PASO_ANGOSTURA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/400_SITIO_DE_PRESA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/450_PUENTE_TURMERO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/175_PTE._VIEJO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/653_EL_CALLAO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/41_CANAGUA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/631_AGUAS_ARRIBA_VERTED..csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/800_SAN_JUAN-MANAPIARE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/370_SARARE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/850_PUERTO_AYACUCHO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/35_HDA._LA_DONCELLA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/473_CLARINES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/200_EL_CARBON.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/788_EL_DORADO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/324_PUENTE_ECUADOR.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/241_PASO_LAS_FLORES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/655_EL_TRIGAL.N.HIPOLITA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/856_SANTA_MARIA-GUAICAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/341_LAS_TRINCHERAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/172_PUENTE_NAVAY.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/725_LA_HORNALLITA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/723_EL_PASO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/589_LA_CAVITA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/315_COPAYA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/651_PTE.PAITO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/745_EL_GAVILAN.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/749_DOS_AGUAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/900_PUENTE_REMOLINO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/691_LA_BOTICA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemetadata.xml"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/830_TAMA-TAMA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/190_LOS_CARACAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/889_EL_CARMEN.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/213_PANAMERICANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/388_SITIO_DE_PRESA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/339_PUENTE_SURIPA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/664_LOS_CAOBOS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/775_CAMPAMENTO_MOBIL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/167_AUTOPISTA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/338_LA_BALSERA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/501_ABAJO-CONFLUENCIA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/679_TODASANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/895_JOBALITO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/803_AMENADIA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/804_AGUAS_JUNTAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/145_FERREIRA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/641_EL_PALMAR.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/506_LA_HONDA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/860_MUSINACIO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/667_LA_MARIPOSA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/797_PASO_CHIGUIRE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/230_PTE._LA_YUCA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/265_PUENTE_BOLIVAR.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/350_QUERECUAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/378_PTE.PARAGUAY.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/795_EL_ROSARIO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/297_LA_CORCOVADA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/317_PUENTE_EL_BAUL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/18_PTE._AMANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/320_EL_PASO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/915_KANARIPO.csv"/>
+    <ore:isDescribedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml</ore:isDescribedBy>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/678_ORITAPO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/153_PUENTE_RIO_FRIO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/405_PASO_VIBORAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/44_PUENTE_BOQUERON.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/214_PUENTE_LA_ACEQUIA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/505_CARRASQUERO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/65_VALLE_SOLO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/441_CABIMBA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/263_LA_COMUNIDAD.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/687_EL_TAMBO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/120_PUENTE_DORADAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/785_LA_VITERA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/395_PUENTE_TINACO.csv"/>
+    <dc:title>Venezuela_Hydrological_Data</dc:title>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/888_SANOJA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/414_LA_GUAYA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/39_EL_CAMBUR.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/36_ARAURIMA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/325_EL_DILUVIO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/310_PASO_LA_ESTACION.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/465_EL_VIGIA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/340_PTE._PORTUGUESA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/361_EL_CAMPERO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/722_YAGUAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/205_COMPAIA_INGLESA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/124_PUENTE_EL_MOLINO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/636_ESTACION_FORESTAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/186_LOS_ARRECIFES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/318_PUENTE_GUANIPA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/22_SAN_FERNANDO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/201_PUERTO_DELICIAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/594_LAS_PALMERAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/735_TAMATAMA.csv"/>
+    <citoterms:isDocumentedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemetadata.xml</citoterms:isDocumentedBy>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/637_HDA.EL_TOLU.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/639_PTE._PUNCERES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/154_TORO_NEGRO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/130_MUCURUBA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/307_LOS_COROZOS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/245_PTE._MASPARRO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/943_OJO_DE_GARZA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/643_PUENTE_MACHANGO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/314_PTE._VENEZUELA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/851_SANTA_MARIA-GUAICAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/68_CATA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/681_LOS_CARACAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/83_CHICHIRIVICHE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/354_BUENOS_AIRES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/430_SABANETA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/335_PASO_LA_BALSA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/710_EL_SAMAN.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/128_HACIENDA_VILLEGAS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/53_BOCONO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/796_ANACOCO_BR._IZQ..csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/835_GUACHAPANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/456_EL_CLAVO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/425_PUENTE_TORRES.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/671_RIO_ARRIBA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/632_AGUA_CLARA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/288_PUENTE_TIGRE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/645_LA_SABANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/387_PUENTE_ALIANZA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/485_PUENTE_URIBANTE.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/5_PUENTE_ACARIGUA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/379_LA_CABANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/131_FUNDO_CARRIZAL.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/748_ENTRE_RIOS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/390_LOS_TORUNOS.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/792_SANTA_MARIA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/342_SAN_JUAN_MACARAPANA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/780_PUNTO_BORAL-CAND..csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/551_PUENTE_PERU.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/195_EL_SOMBRERO.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/358_LA_FRONTALIA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/272_LA_ALCABALA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/70_SITIO_DE_PRESA.csv"/>
+    <ore:aggregates rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/363_HDA._LAS_MERCEDES.csv"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/710_EL_SAMAN.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/157_QUEBRADA_SECA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/340_PTE._PORTUGUESA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/318_PUENTE_GUANIPA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/245_PTE._MASPARRO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/131_FUNDO_CARRIZAL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/297_LA_CORCOVADA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/200_EL_CARBON.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/631_AGUAS_ARRIBA_VERTED..csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/666_MANZANARES.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/37_SAN_NICOLAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/73_HDA._VALERITA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/272_LA_ALCABALA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/361_EL_CAMPERO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/830_TAMA-TAMA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/18_PTE._AMANA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/725_LA_HORNALLITA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://foresite-toolkit.googlecode.com/#pythonAgent">
+    <foaf:mbox>foresite@googlegroups.com</foaf:mbox>
+    <foaf:name>Foresite Toolkit (Python)</foaf:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/750_PIE_DE_SALTO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/387_PUENTE_ALIANZA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/197_CHARCO_LARGO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/850_PUERTO_AYACUCHO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/378_PTE.PARAGUAY.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/205_COMPAIA_INGLESA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/130_MUCURUBA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/145_FERREIRA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/715_PUENTE_INTERNACIONAL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/687_EL_TAMBO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/22_SAN_FERNANDO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/50_PUENTE_JUNIN.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/810_CARARABO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/240_GUARIPA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/39_EL_CAMBUR.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/912_CIUDAD_PIAROA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/632_AGUA_CLARA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/485_PUENTE_URIBANTE.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/510_SIERRA_AZUL.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/748_ENTRE_RIOS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/637_HDA.EL_TOLU.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/53_BOCONO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/796_ANACOCO_BR._IZQ..csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/325_EL_DILUVIO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/723_EL_PASO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/900_PUENTE_REMOLINO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/263_LA_COMUNIDAD.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/190_LOS_CARACAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/339_PUENTE_SURIPA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml">
+    <ore:describes rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation"/>
+    <dc:format>application/rdf+xml</dc:format>
+    <dc:identifier>6d6104665e4842d4b58035066bb34fa0</dc:identifier>
+    <dc:creator rdf:resource="http://foresite-toolkit.googlecode.com/#pythonAgent"/>
+    <rdf:type rdf:resource="http://www.openarchives.org/ore/terms/ResourceMap"/>
+    <dcterms:created>2025-03-22T05:53:33Z</dcterms:created>
+    <dcterms:modified>2025-03-22T05:53:33Z</dcterms:modified>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/265_PUENTE_BOLIVAR.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/405_PASO_VIBORAL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/655_EL_TRIGAL.N.HIPOLITA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/792_SANTA_MARIA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/125_EJIDO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/473_CLARINES.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/310_PASO_LA_ESTACION.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/43_PIE_DE_MONTE.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/414_LA_GUAYA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/55_PENA_LARGA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/165_PUENTE_MUCUCHACHI.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.openarchives.org/ore/terms/Aggregation">
+    <rdfs1:isDefinedBy>http://www.openarchives.org/ore/terms/</rdfs1:isDefinedBy>
+    <rdfs1:label>Aggregation</rdfs1:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemetadata.xml">
+    <citoterms:documents>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</citoterms:documents>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:title>Dublin Core science metadata document describing the HydroShare resource</dc:title>
+    <dc:format>application/rdf+xml</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/370_SARARE.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/167_AUTOPISTA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/651_PTE.PAITO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/44_PUENTE_BOQUERON.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/379_LA_CABANA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/341_LAS_TRINCHERAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/358_LA_FRONTALIA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/65_VALLE_SOLO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/118_CANAGUAIMA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/888_SANOJA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/186_LOS_ARRECIFES.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/280_SANTA_INES.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/507_LA_HORMIGA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/679_TODASANA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/856_SANTA_MARIA-GUAICAS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/797_PASO_CHIGUIRE.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/686_PASO_ANGOSTURA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/241_PASO_LAS_FLORES.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/594_LAS_PALMERAS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/338_LA_BALSERA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/786_SAN_LUIS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/400_SITIO_DE_PRESA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/124_PUENTE_EL_MOLINO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/804_AGUAS_JUNTAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/643_PUENTE_MACHANGO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/36_ARAURIMA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/83_CHICHIRIVICHE.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/120_PUENTE_DORADAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/175_PTE._VIEJO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/691_LA_BOTICA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/889_EL_CARMEN.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/672_EL_DESECHO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/460_HDA._TAZON.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/705_BRUZUAL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/501_ABAJO-CONFLUENCIA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/785_LA_VITERA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/851_SANTA_MARIA-GUAICAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/805_PTE._ACHAGUAS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/214_PUENTE_LA_ACEQUIA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/749_DOS_AGUAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/195_EL_SOMBRERO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/201_PUERTO_DELICIAS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/440_LA_ESPINOSA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/835_GUACHAPANA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/335_PASO_LA_BALSA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/354_BUENOS_AIRES.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/312_BARRANCAS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/671_RIO_ARRIBA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/803_AMENADIA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/505_CARRASQUERO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/70_SITIO_DE_PRESA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/664_LOS_CAOBOS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/775_CAMPAMENTO_MOBIL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/860_MUSINACIO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/363_HDA._LAS_MERCEDES.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/636_ESTACION_FORESTAL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/230_PTE._LA_YUCA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/390_LOS_TORUNOS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/720_ELORZA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/591_NUEVA_FLORIDA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/187_BAJO_NEGRO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/382_LA_HAMACA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/857_LAS_PALMAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/551_PUENTE_PERU.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/324_PUENTE_ECUADOR.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/320_EL_PASO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/895_JOBALITO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/738_SOLANO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/465_EL_VIGIA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/430_SABANETA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/456_EL_CLAVO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/722_YAGUAL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/288_PUENTE_TIGRE.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/153_PUENTE_RIO_FRIO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/317_PUENTE_EL_BAUL.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/486_SITIO_DE_PRESA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/450_PUENTE_TURMERO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/155_CARPINTERO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/395_PUENTE_TINACO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/315_COPAYA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/425_PUENTE_TORRES.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/645_LA_SABANA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.openarchives.org/ore/terms/ResourceMap">
+    <rdfs1:isDefinedBy>http://www.openarchives.org/ore/terms/</rdfs1:isDefinedBy>
+    <rdfs1:label>ResourceMap</rdfs1:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/307_LOS_COROZOS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/943_OJO_DE_GARZA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/506_LA_HONDA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/639_PTE._PUNCERES.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/890_CAMAGUAN-SAMAN_GACHO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/41_CANAGUA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/35_HDA._LA_DONCELLA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/301_PTE._NUEVO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/342_SAN_JUAN_MACARAPANA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/202_ARISMENDI.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/316_ARENALES.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/128_HACIENDA_VILLEGAS.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/848_PLATANAL.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/30_LA_CHORRERA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/780_PUNTO_BORAL-CAND..csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/800_SAN_JUAN-MANAPIARE.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/350_QUERECUAL.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/747_EL_PERRO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/681_LOS_CARACAS.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/678_ORITAPO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/820_SAN_CARLOS-R.NEGRO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/68_CATA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/314_PTE._VENEZUELA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/5_PUENTE_ACARIGUA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/910_YEKUANA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/388_SITIO_DE_PRESA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/589_LA_CAVITA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/541_HDA._SANTIAGO.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/19_HDA._EL_CAPITAN.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/441_CABIMBA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/667_LA_MARIPOSA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/213_PANAMERICANA.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/653_EL_CALLAO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/745_EL_GAVILAN.csv">
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+    <dc:format>text/csv</dc:format>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/198_MANIROTE.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/735_TAMATAMA.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/915_KANARIPO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/788_EL_DORADO.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/contents/172_PUENTE_NAVAY.csv">
+    <dc:format>text/csv</dc:format>
+    <ore:isAggregatedBy>http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0/data/resourcemap.xml#aggregation</ore:isAggregatedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.hydroshare.org/terms/CompositeResource">
+    <rdfs1:label>Composite Resource</rdfs1:label>
+    <rdfs1:isDefinedBy>http://www.hydroshare.org/terms</rdfs1:isDefinedBy>
+  </rdf:Description>
+</rdf:RDF>

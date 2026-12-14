@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "verification_date": "2026-12-07",
+  "purpose": "Reproduce the decided v4 station datasets and plotting inputs from local raw observations",
+  "previous_release_reads_blocked": true,
+  "raw_observation_writes_blocked": true,
+  "raw_folder_symbolic_links": 0,
+  "assessed_observation_paths_checked": 16493,
+  "all_observation_paths_resolve_to_raw_or_v4_owned_inputs": true,
+  "source_timestep_cases": 57933,
+  "exact_measured_date_set_checks": 57933,
+  "availability_differences": 0,
+  "original_dga_members_checked": 126,
+  "original_dga_source_rows": 72697842,
+  "full_dga_normalized_record_files_checked": 761,
+  "discharge_products_with_original_value_checks": 14455,
+  "original_timestamp_or_daily_statistic_value_pairs_checked": 462219,
+  "scientific_rule_tests_passed": 7,
+  "station_counts": {
+    "daily": 7166,
+    "subdaily": 4074,
+    "unique_outlets": 8574
+  },
+  "manual_decisions_preserved": 23,
+  "explicit_product_choices_preserved": 8,
+  "outlet_selection_counts": {
+    "1980_2019_at_least_20": 2996,
+    "1990_2019_more_than_20": 2692
+  },
+  "individual_PNG_figures_and_maps": 64,
+  "rebuilt_release_validation_passed": true,
+  "installed_and_tested_python_AST_match": true,
+  "python_AST_fingerprint": "5bb398ab3fabfafa99897e85134d8f51800a4c337b528f69f3dcaa719649f4d9",
+  "python": "3.12.14",
+  "platform": "macOS-26.6.2-x86_64-i386-64bit",
+  "packages": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "netCDF4": "1.7.4",
+    "geopandas": "1.1.4",
+    "pyogrio": "0.13.0",
+    "matplotlib": "3.11.1"
+  },
+  "immutable_input_manifest_sha256": "ffb360176995114a99f0cd569f0a728abd2288217c57e8118fc555339ee5ef01",
+  "final_datasets_changed": false,
+  "note": "Daily statistics are compared by reported calendar date; native observations by exact recorded timestamp. Rebuilt CSV layout and gzip bytes may differ while source values, identities and measured-date sets are preserved."
+}

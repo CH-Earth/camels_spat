@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:hsterms="https://www.hydroshare.org/terms/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+>
+  <hsterms:CompositeResource rdf:about="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0">
+    <dc:rights>
+      <rdf:Description>
+        <hsterms:rightsStatement>This resource is shared under the Creative Commons Attribution CC BY.</hsterms:rightsStatement>
+        <hsterms:URL rdf:resource="http://creativecommons.org/licenses/by/4.0/"/>
+      </rdf:Description>
+    </dc:rights>
+    <dc:subject>Discharge</dc:subject>
+    <dc:identifier>
+      <rdf:Description>
+        <hsterms:hydroShareIdentifier rdf:resource="http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0"/>
+      </rdf:Description>
+    </dc:identifier>
+    <dc:title>Venezuela_Hydrological_Data</dc:title>
+    <dc:date>
+      <dcterms:modified>
+        <rdf:value>2021-01-26T10:06:11.663457+00:00</rdf:value>
+      </dcterms:modified>
+    </dc:date>
+    <dc:language>eng</dc:language>
+    <dc:creator>
+      <rdf:Description>
+        <hsterms:phone></hsterms:phone>
+        <hsterms:organization>BYU</hsterms:organization>
+        <hsterms:name>Sanchez-Lozano, Jorge Luis</hsterms:name>
+        <hsterms:description rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3041</hsterms:description>
+        <hsterms:hydroshare_user_id rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3041</hsterms:hydroshare_user_id>
+        <hsterms:email>jorgessanchez7@gmail.com</hsterms:email>
+        <hsterms:creatorOrder rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</hsterms:creatorOrder>
+      </rdf:Description>
+    </dc:creator>
+    <dcterms:bibliographicCitation>Sanchez-Lozano, J. L. (2021). Venezuela_Hydrological_Data, HydroShare, http://www.hydroshare.org/resource/6d6104665e4842d4b58035066bb34fa0</dcterms:bibliographicCitation>
+    <dc:description>
+      <rdf:Description>
+        <dcterms:abstract>This is the historical discharge data for the rivers in Venezuela from the National Basic Network operated by the INAMEH. The information is from the historic database.</dcterms:abstract>
+      </rdf:Description>
+    </dc:description>
+    <dc:date>
+      <dcterms:created>
+        <rdf:value>2021-01-26T09:46:06.168173+00:00</rdf:value>
+      </dcterms:created>
+    </dc:date>
+    <dc:subject>INAMEH</dc:subject>
+    <dc:coverage>
+      <dcterms:box>
+        <rdf:value>projection=WGS 84 EPSG:4326; units=Decimal degrees; northlimit=11.9906; eastlimit=-59.4847; southlimit=0.3457; westlimit=-73.2836</rdf:value>
+      </dcterms:box>
+    </dc:coverage>
+    <dc:subject>Venezuela</dc:subject>
+    <dc:type>
+      <rdf:Description rdf:about="http://www.hydroshare.org/terms/CompositeResource">
+        <rdfs:label>Composite Resource</rdfs:label>
+        <rdfs:isDefinedBy rdf:resource="https://www.hydroshare.org/terms/"/>
+      </rdf:Description>
+    </dc:type>
+  </hsterms:CompositeResource>
+</rdf:RDF>

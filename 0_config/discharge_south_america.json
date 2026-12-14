@@ -1,0 +1,7 @@
+{
+  "raw_root": "../ALL_RAW_DATA_CAMELS_SPAT_SA_Q",
+  "workspace": "../processing_data/temp/discharge_rebuild",
+  "release": "../processing_data/release/discharge",
+  "metadata_root": "../processing_data/camels-spat-data",
+  "workers": 2
+}

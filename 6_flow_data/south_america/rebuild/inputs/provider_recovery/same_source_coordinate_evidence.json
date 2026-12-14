@@ -1,0 +1,3912 @@
+{
+  "DGA:station:02110031": {
+    "source_station_id": "DGA:station:02110031",
+    "source": "DGA",
+    "original_station_code": "02110031",
+    "station_name": "RIO LOA EN ANGOSTURA",
+    "country": "Chile",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 1536,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.458333333333332,
+        "longitude": -68.7363888888889,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.csv",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -22.4583,
+        "longitude": -68.7364,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "CR2 metadata for matching DGA official code; cross-provider location candidate"
+          },
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference CL_2110031; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CR2; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "DGA:station:04506005": {
+    "source_station_id": "DGA:station:04506005",
+    "source": "DGA",
+    "original_station_code": "04506005",
+    "station_name": "CANAL ALIMENTADOR RECOLETA EN BOCATOMA",
+    "country": "Chile",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 4550,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -30.7,
+        "longitude": -70.9,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.csv",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -30.7,
+        "longitude": -70.9,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "CR2 metadata for matching DGA official code; cross-provider location candidate"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CR2; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "DGA:station:04535003": {
+    "source_station_id": "DGA:station:04535003",
+    "source": "DGA",
+    "original_station_code": "04535003",
+    "station_name": "CANAL MATRIZ COGOTI EN BOCATOMA",
+    "country": "Chile",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 1074,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -30.883333333333333,
+        "longitude": -71.01666666666667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.csv",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -30.8833,
+        "longitude": -71.0167,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "CR2 metadata for matching DGA official code; cross-provider location candidate"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CR2; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "DGA:station:05410005": {
+    "source_station_id": "DGA:station:05410005",
+    "source": "DGA",
+    "original_station_code": "05410005",
+    "station_name": "RIO ACONCAGUA EN SAN FELIPE",
+    "country": "Chile",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 16359,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -32.7575,
+        "longitude": -70.7363888888889,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.csv",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -32.7572,
+        "longitude": -70.7367,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "CR2 metadata for matching DGA official code; cross-provider location candidate"
+          },
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference CL_5410005; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CR2; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "DGA:station:05722007": {
+    "source_station_id": "DGA:station:05722007",
+    "source": "DGA",
+    "original_station_code": "05722007",
+    "station_name": "RIO MAPOCHO EN LOS ALMENDROS GPRS",
+    "country": "Chile",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 1,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -33.370555555555555,
+        "longitude": -70.45083333333334,
+        "coordinate_datum": "19",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.csv",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "DGA:station:10113003": {
+    "source_station_id": "DGA:station:10113003",
+    "source": "DGA",
+    "original_station_code": "10113003",
+    "station_name": "RIO SAN PEDRO EN PUCONO",
+    "country": "Chile",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 1235,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -39.759166666666665,
+        "longitude": -72.58944444444444,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.csv",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/DGA/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original Chile source DMS fields, converted to decimal south/west; source datum needs confirmation"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:26795800": {
+    "source_station_id": "HIDROWEB:station:26795800",
+    "source": "HIDROWEB",
+    "original_station_code": "26795800",
+    "station_name": "PONTE RIO XAVANTE",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -11.6896,
+        "longitude": -49.4916,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -11.68955,
+        "longitude": -49.49164,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:26796000": {
+    "source_station_id": "HIDROWEB:station:26796000",
+    "source": "HIDROWEB",
+    "original_station_code": "26796000",
+    "station_name": "FOZ RIO XAVANTE",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 2,
+    "largest_previous_product_measured_date_count": 2752,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -11.4013,
+        "longitude": -49.656,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -11.40129,
+        "longitude": -49.656,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -11.4011,
+        "longitude": -49.6556,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_26796000; matching official ID"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CAMELS-BR; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:28280000": {
+    "source_station_id": "HIDROWEB:station:28280000",
+    "source": "HIDROWEB",
+    "original_station_code": "28280000",
+    "station_name": "ARAGUANÃ",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 2,
+    "largest_previous_product_measured_date_count": 2959,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -6.56557,
+        "longitude": -48.63553,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -6.56557,
+        "longitude": -48.6355,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -6.5778,
+        "longitude": -48.6367,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_28280000; matching official ID"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CAMELS-BR; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:28844995": {
+    "source_station_id": "HIDROWEB:station:28844995",
+    "source": "HIDROWEB",
+    "original_station_code": "28844995",
+    "station_name": "RIO SÃO MARTINHO",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -5.78905,
+        "longitude": -48.1781,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -5.78905,
+        "longitude": -48.17809,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:34219100": {
+    "source_station_id": "HIDROWEB:station:34219100",
+    "source": "HIDROWEB",
+    "original_station_code": "34219100",
+    "station_name": "GUADALUPE",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.4775,
+        "longitude": -43.2569,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -6.7722,
+        "longitude": -43.5469,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:35630000": {
+    "source_station_id": "HIDROWEB:station:35630000",
+    "source": "HIDROWEB",
+    "original_station_code": "35630000",
+    "station_name": "CAMPO GRANDE",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 1,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -3.76194,
+        "longitude": -38.68444,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -3.7619,
+        "longitude": -38.6844,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -3.7619,
+        "longitude": -38.6844,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_35669100; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:38341000": {
+    "source_station_id": "HIDROWEB:station:38341000",
+    "source": "HIDROWEB",
+    "original_station_code": "38341000",
+    "station_name": "AÇUDE PINGA",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -6.01713,
+        "longitude": -36.28131,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -6.01713,
+        "longitude": -36.2813,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:38855020": {
+    "source_station_id": "HIDROWEB:station:38855020",
+    "source": "HIDROWEB",
+    "original_station_code": "38855020",
+    "station_name": "PISF SÍTIO RIACHO FUNDO",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -7.60372,
+        "longitude": -36.306,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -7.60372,
+        "longitude": -36.30597,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:39610300": {
+    "source_station_id": "HIDROWEB:station:39610300",
+    "source": "HIDROWEB",
+    "original_station_code": "39610300",
+    "station_name": "JUNDIÁ",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -8.94357,
+        "longitude": -35.5552,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -8.94357,
+        "longitude": -35.55515,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:40150000": {
+    "source_station_id": "HIDROWEB:station:40150000",
+    "source": "HIDROWEB",
+    "original_station_code": "40150000",
+    "station_name": "CARMO DO CAJURU",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 2,
+    "largest_previous_product_measured_date_count": 32568,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -20.1922,
+        "longitude": -44.7936,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -20.1811,
+        "longitude": -44.7939,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -20.1811,
+        "longitude": -44.7939,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_40150000; matching official ID"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CAMELS-BR; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:50138900": {
+    "source_station_id": "HIDROWEB:station:50138900",
+    "source": "HIDROWEB",
+    "original_station_code": "50138900",
+    "station_name": "AÇUDE COCOROBÓ MONTANTE",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -9.85511,
+        "longitude": -39.22774,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -9.85511,
+        "longitude": -39.2277,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:56950080": {
+    "source_station_id": "HIDROWEB:station:56950080",
+    "source": "HIDROWEB",
+    "original_station_code": "56950080",
+    "station_name": "UHE PONTE DO SILVA - UPS ",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -20.35222,
+        "longitude": -42.065,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -20.3522,
+        "longitude": -42.065,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:57414500": {
+    "source_station_id": "HIDROWEB:station:57414500",
+    "source": "HIDROWEB",
+    "original_station_code": "57414500",
+    "station_name": "IBITIRAMA - SÃO JOSÉ DO CAPARAÓ",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -20.4284,
+        "longitude": -41.6795,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -20.42836,
+        "longitude": -41.67955,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:58110010": {
+    "source_station_id": "HIDROWEB:station:58110010",
+    "source": "HIDROWEB",
+    "original_station_code": "58110010",
+    "station_name": "JACAREÍ",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 798,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -23.3078,
+        "longitude": -45.975,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -23.2853,
+        "longitude": -45.9772,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -23.3078,
+        "longitude": -45.975,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_58110002; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:58826035": {
+    "source_station_id": "HIDROWEB:station:58826035",
+    "source": "HIDROWEB",
+    "original_station_code": "58826035",
+    "station_name": "YPU",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.2956,
+        "longitude": -42.5267,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.29556,
+        "longitude": -42.52667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:58826060": {
+    "source_station_id": "HIDROWEB:station:58826060",
+    "source": "HIDROWEB",
+    "original_station_code": "58826060",
+    "station_name": "OLARIA",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.30861,
+        "longitude": -42.54222,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.3086,
+        "longitude": -42.5422,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:59228050": {
+    "source_station_id": "HIDROWEB:station:59228050",
+    "source": "HIDROWEB",
+    "original_station_code": "59228050",
+    "station_name": "COLUBANDÊ-ALCÂNTARA",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.8494,
+        "longitude": -43.0087,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.84939,
+        "longitude": -43.00869,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:59248900": {
+    "source_station_id": "HIDROWEB:station:59248900",
+    "source": "HIDROWEB",
+    "original_station_code": "59248900",
+    "station_name": "BARRAGEM DA CEDAE",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.65811,
+        "longitude": -42.93658,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.6581,
+        "longitude": -42.9366,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:59284200": {
+    "source_station_id": "HIDROWEB:station:59284200",
+    "source": "HIDROWEB",
+    "original_station_code": "59284200",
+    "station_name": "CIEP 100",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.77944,
+        "longitude": -43.39944,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.7794,
+        "longitude": -43.3994,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:59305071": {
+    "source_station_id": "HIDROWEB:station:59305071",
+    "source": "HIDROWEB",
+    "original_station_code": "59305071",
+    "station_name": "CAPELA MAYRINK",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.95683,
+        "longitude": -43.2775,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.9568,
+        "longitude": -43.2775,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:59373000": {
+    "source_station_id": "HIDROWEB:station:59373000",
+    "source": "HIDROWEB",
+    "original_station_code": "59373000",
+    "station_name": "VILA PEREQUÊ",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -23.0025,
+        "longitude": -44.54333,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -23.0025,
+        "longitude": -44.5433,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:60134000": {
+    "source_station_id": "HIDROWEB:station:60134000",
+    "source": "HIDROWEB",
+    "original_station_code": "60134000",
+    "station_name": "BARRA DOS PERDIZES",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -18.5206,
+        "longitude": -47.5578,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -18.52056,
+        "longitude": -47.5578,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:60855030": {
+    "source_station_id": "HIDROWEB:station:60855030",
+    "source": "HIDROWEB",
+    "original_station_code": "60855030",
+    "station_name": "PONTE DO PRATA",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -19.0303,
+        "longitude": -49.7017,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -19.0303,
+        "longitude": -49.7014,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -19.0356,
+        "longitude": -49.6972,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_60855000; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      },
+      {
+        "latitude": -28.6775,
+        "longitude": -51.6081,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_86420000; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:64565500": {
+    "source_station_id": "HIDROWEB:station:64565500",
+    "source": "HIDROWEB",
+    "original_station_code": "64565500",
+    "station_name": "RODOVIA PR-470",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 2,
+    "largest_previous_product_measured_date_count": 1825,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.7238,
+        "longitude": -52.2781,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.7231,
+        "longitude": -52.2786,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -22.7231,
+        "longitude": -52.2786,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_64565500; matching official ID"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=CAMELS-BR; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:66380100": {
+    "source_station_id": "HIDROWEB:station:66380100",
+    "source": "HIDROWEB",
+    "original_station_code": "66380100",
+    "station_name": "RIO SÃO LOURENÇO - SÃO PEDRO DA CIPA",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -15.9981,
+        "longitude": -54.9228,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_all_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_fluviometric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/brazil_subdaily_candidates.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -15.9981,
+        "longitude": -54.9217,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "HIDROWEB:station:67170500": {
+    "source_station_id": "HIDROWEB:station:67170500",
+    "source": "HIDROWEB",
+    "original_station_code": "67170500",
+    "station_name": "SAN CARLOS",
+    "country": "Unknown (outside Brazilian state inventory)",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 0,
+    "largest_previous_product_measured_date_count": 0,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -22.23333,
+        "longitude": -57.36667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/telemetric_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -22.2333,
+        "longitude": -57.3667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/HIDROWEB/inventory/all_stations_hidroweb.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_AAFGO": {
+    "source_station_id": "ONS:station:R_AAFGO",
+    "source": "ONS",
+    "original_station_code": "R_AAFGO",
+    "station_name": "FERREIRA GOMES",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 18030,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": 0.855666667,
+        "longitude": -51.19683333,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_AMCLR": {
+    "source_station_id": "ONS:station:R_AMCLR",
+    "source": "ONS",
+    "original_station_code": "R_AMCLR",
+    "station_name": "COLIDER",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 17108,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -10.97555556,
+        "longitude": -55.76333333,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_AMDA": {
+    "source_station_id": "ONS:station:R_AMDA",
+    "source": "ONS",
+    "original_station_code": "R_AMDA",
+    "station_name": "DARDANELOS",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 14749,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -10.16305556,
+        "longitude": -59.46361111,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_AMJRN": {
+    "source_station_id": "ONS:station:R_AMJRN",
+    "source": "ONS",
+    "original_station_code": "R_AMJRN",
+    "station_name": "JURUENA",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 11509,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -13.4019441,
+        "longitude": -59.0056391,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_AMSAJ": {
+    "source_station_id": "ONS:station:R_AMSAJ",
+    "source": "ONS",
+    "original_station_code": "R_AMSAJ",
+    "station_name": "STO ANTONIO DO JARI",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 15282,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -0.8675,
+        "longitude": -52.40555556,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_AMSU": {
+    "source_station_id": "ONS:station:R_AMSU",
+    "source": "ONS",
+    "original_station_code": "R_AMSU",
+    "station_name": "SAMUEL",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 18741,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -8.751944444,
+        "longitude": -63.45416667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_IGFND": {
+    "source_station_id": "ONS:station:R_IGFND",
+    "source": "ONS",
+    "original_station_code": "R_IGFND",
+    "station_name": "FUNDÃO",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -25.70083333,
+        "longitude": -52.00361111,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -24.7667,
+        "longitude": -50.0667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_64476000; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_IGSCL": {
+    "source_station_id": "ONS:station:R_IGSCL",
+    "source": "ONS",
+    "original_station_code": "R_IGSCL",
+    "station_name": "SANTA CLARA-PR",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -25.64611111,
+        "longitude": -51.95611111,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_ITRSL": {
+    "source_station_id": "ONS:station:R_ITRSL",
+    "source": "ONS",
+    "original_station_code": "R_ITRSL",
+    "station_name": "ROSAL",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -20.91666667,
+        "longitude": -41.72166667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_PGUCV": {
+    "source_station_id": "ONS:station:R_PGUCV",
+    "source": "ONS",
+    "original_station_code": "R_PGUCV",
+    "station_name": "PEDRA DO CAVALO",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -12.5825,
+        "longitude": -39.00194444,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -12.6,
+        "longitude": -38.9833,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_51490000; name-only identity candidate, not approved"
+          }
+        ]
+      },
+      {
+        "latitude": -12.600000381469727,
+        "longitude": -38.98332977294922,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "GRDC-stations.csv",
+            "method": "Reference BR_3652135; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=GRDC; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_PNST": {
+    "source_station_id": "ONS:station:R_PNST",
+    "source": "ONS",
+    "original_station_code": "R_PNST",
+    "station_name": "SALTO",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 18204,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -18.8075,
+        "longitude": -51.17111111,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_PNSV": {
+    "source_station_id": "ONS:station:R_PNSV",
+    "source": "ONS",
+    "original_station_code": "R_PNSV",
+    "station_name": "S.R.VERDINHO",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 18204,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -19.14555556,
+        "longitude": -50.76722222,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_PPORI": {
+    "source_station_id": "ONS:station:R_PPORI",
+    "source": "ONS",
+    "original_station_code": "R_PPORI",
+    "station_name": "OURINHOS",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -23.06777778,
+        "longitude": -49.8375,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_PPPJU": {
+    "source_station_id": "ONS:station:R_PPPJU",
+    "source": "ONS",
+    "original_station_code": "R_PPPJU",
+    "station_name": "PIRAJU",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -23.15333333,
+        "longitude": -49.38083333,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_PYPP": {
+    "source_station_id": "ONS:station:R_PYPP",
+    "source": "ONS",
+    "original_station_code": "R_PYPP",
+    "station_name": "PONTE DE PEDRA",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 19140,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -17.58638889,
+        "longitude": -54.90722222,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -16.6525,
+        "longitude": -54.7292,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_66455000; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_PYUIQ": {
+    "source_station_id": "ONS:station:R_PYUIQ",
+    "source": "ONS",
+    "original_station_code": "R_PYUIQ",
+    "station_name": "ITIQUIRA I",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 19056,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -17.08361111,
+        "longitude": -54.87555556,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_RIGAR": {
+    "source_station_id": "ONS:station:R_RIGAR",
+    "source": "ONS",
+    "original_station_code": "R_RIGAR",
+    "station_name": "GARIBALDI",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -27.62472222,
+        "longitude": -50.98388889,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_RIITÁ": {
+    "source_station_id": "ONS:station:R_RIITÁ",
+    "source": "ONS",
+    "original_station_code": "R_RIITÁ",
+    "station_name": "ITÁ",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 22587,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -27.28222222,
+        "longitude": -52.38555556,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -27.2814,
+        "longitude": -52.3356,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_73200000; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "ONS:station:R_TOLAJ": {
+    "source_station_id": "ONS:station:R_TOLAJ",
+    "source": "ONS",
+    "original_station_code": "R_TOLAJ",
+    "station_name": "LAJEADO",
+    "country": "Brazil",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 1,
+    "largest_previous_product_measured_date_count": 21948,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -9.756388889,
+        "longitude": -48.37416667,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/ONS/inventory/all_stations_inventory.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [
+      {
+        "latitude": -25.1994,
+        "longitude": -50.5247,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "CAMELS-stations.csv",
+            "method": "Reference BR_64442800; name-only identity candidate, not approved"
+          },
+          {
+            "path": "v1/CAMELS-SPAT-SA-stations-basic.csv",
+            "method": "Existing v1 coordinates; main_source=HIDROWEB; name-based unapproved identity candidate"
+          }
+        ]
+      },
+      {
+        "latitude": -25.199399948120117,
+        "longitude": -50.52470016479492,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "GRDC-stations.csv",
+            "method": "Reference BR_3663015; name-only identity candidate, not approved"
+          }
+        ]
+      }
+    ],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  },
+  "SENAMHI_PERU:station:472E112A": {
+    "source_station_id": "SENAMHI_PERU:station:472E112A",
+    "source": "SENAMHI_PERU",
+    "original_station_code": "472E112A",
+    "station_name": "ILAVE",
+    "country": "Peru",
+    "raw_exclusion_reason": "Remove: no valid primary coordinates",
+    "downloaded_candidate_product_count": 2,
+    "largest_previous_product_measured_date_count": 2154,
+    "original_source_coordinate_candidates": [
+      {
+        "latitude": -16.0883,
+        "longitude": -69.6312,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/downloaded_streamflow_stations.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/hydrological_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/phisis_stations_source_attributes.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/streamflow_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/downloaded_streamflow_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/hydrological_stations.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/hydrological_stations.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      },
+      {
+        "latitude": -16.08825,
+        "longitude": -69.62592,
+        "coordinate_datum": "not reported in extracted fields",
+        "evidence": [
+          {
+            "path": "v2/audit/raw_source_stations_daily.csv.gz",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "v2/inputs/source_snapshot/station_inventories/local_datasets_raw_stations.csv",
+            "method": "Preserved same-station coordinate variants"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/all_stations_inventory.csv",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/stations_all.geojson",
+            "method": "Original source latitude/longitude fields"
+          },
+          {
+            "path": "ALL_RAW_DATA_CAMELS_SPAT_SA_Q/SENAMHI_PERU/inventory/stations_all.geojson",
+            "method": "Original geographic GeoJSON point geometry"
+          }
+        ]
+      }
+    ],
+    "other_source_coordinate_candidates": [],
+    "result": "coordinates_present_in_same_source_metadata",
+    "no_station_file_modified": true
+  }
+}

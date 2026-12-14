@@ -1,0 +1,18 @@
+{
+  "version": "source_coordinates_and_post1979_366_or_historical_1827_v2",
+  "selection_stage": "source_records_before_duplicates",
+  "coordinates_required": true,
+  "coordinate_basis": "Valid finite primary latitude/longitude pair from this source record; no counterpart exception",
+  "post1980_minimum_distinct_days": 366,
+  "cutoff_inclusive": "1980-01-01",
+  "historical_window_last_day": "1979-12-31",
+  "historical_required_effective_years": 5,
+  "effective_year_days": 365.25,
+  "historical_minimum_distinct_days": 1827,
+  "historical_window_calendar_years": 10,
+  "operational_year": 2026,
+  "operational_status_does_not_override_selection": true,
+  "dates_pooled_across_providers": false,
+  "duplicates_evaluated": false,
+  "original_discharge_products_remain_separate": true
+}

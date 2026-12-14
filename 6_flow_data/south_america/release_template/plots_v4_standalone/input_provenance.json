@@ -1,0 +1,37 @@
+{
+  "release": "v4",
+  "release_date": "2026-12-07",
+  "observation_assessment_date": "2026-12-03",
+  "station_counts": {
+    "daily": 7166,
+    "subdaily": 4074,
+    "unique_outlets": 8574
+  },
+  "input_files": [
+    {
+      "copy": "inputs/daily/stations.csv",
+      "bytes": 1503190,
+      "sha256": "f6ef6587a9bcce19464bcc7daf66af8005ba024fafefd58460a94c1d8864c29d"
+    },
+    {
+      "copy": "inputs/subdaily/stations.csv",
+      "bytes": 887590,
+      "sha256": "e234f9c4ad799ef715259c34e453d19842687603ea3f179c11f2f343daaad662"
+    },
+    {
+      "copy": "inputs/annual_valid_measured_days.csv.gz",
+      "bytes": 1180877,
+      "sha256": "48b43b5628378abf7d47a07f4ffa81d7f5dceed457ad6f497b31df5a7d4cf408"
+    },
+    {
+      "copy": "inputs/map_boundaries/ne_110m_admin_0_countries.geojson",
+      "bytes": 838726,
+      "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f"
+    },
+    {
+      "copy": "inputs/delineation/data_availability.csv",
+      "bytes": 1106054,
+      "sha256": "6d8211fabfb9475828940bc19e5a68939134076d903f9c4549dc6c0e637de0d6"
+    }
+  ]
+}

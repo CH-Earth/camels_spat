@@ -1,0 +1,317 @@
+{
+  "rule": "Resolve nominated existing candidates when original provider matches and local has at least as many valid measured dates; retain protected IDs, source uniqueness and ID/name-location support",
+  "minimum_local_to_external_valid_days_ratio": 1.0,
+  "resolutions": [
+    {
+      "resolution_id": "local_22f585d3a7a4",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:13405000",
+        "grdc|GRDC:station:3634450",
+        "local_datasets|HIDROWEB:station:13405000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:13405000",
+      "external_source_key": "grdc|GRDC:station:3634450",
+      "station_names": [
+        "SERINGAL GUARANY",
+        "SERINGAL GUARANY"
+      ]
+    },
+    {
+      "resolution_id": "local_2b9cd22767eb",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:14530000",
+        "grdc|GRDC:station:3618715",
+        "local_datasets|HIDROWEB:station:14530000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:14530000",
+      "external_source_key": "grdc|GRDC:station:3618715",
+      "station_names": [
+        "VILA SURUMU",
+        "VILA SURUMU"
+      ]
+    },
+    {
+      "resolution_id": "local_6c98db99b642",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:14550000",
+        "grdc|GRDC:station:3618711",
+        "local_datasets|HIDROWEB:station:14550000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:14550000",
+      "external_source_key": "grdc|GRDC:station:3618711",
+      "station_names": [
+        "MALOCA DO CONTAO",
+        "MALOCA DO CONT\u00c3O"
+      ]
+    },
+    {
+      "resolution_id": "local_a726e21122da",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:14650000",
+        "grdc|GRDC:station:3618731",
+        "local_datasets|HIDROWEB:station:14650000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:14650000",
+      "external_source_key": "grdc|GRDC:station:3618731",
+      "station_names": [
+        "POSTO FUNAI",
+        "POSTO FUNAI"
+      ]
+    },
+    {
+      "resolution_id": "local_a0dceb0ec86d",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:15200000",
+        "grdc|GRDC:station:3617811",
+        "local_datasets|HIDROWEB:station:15200000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:15200000",
+      "external_source_key": "grdc|GRDC:station:3617811",
+      "station_names": [
+        "PRINCIPE DA BEIRA",
+        "PRINCIPE DA BEIRA"
+      ]
+    },
+    {
+      "resolution_id": "local_402261c7e985",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:18620000",
+        "grdc|GRDC:station:3638219",
+        "local_datasets|HIDROWEB:station:18620000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:18620000",
+      "external_source_key": "grdc|GRDC:station:3638219",
+      "station_names": [
+        "CACHOEIRA DA LUZ",
+        "CACHOEIRA DA LUZ"
+      ]
+    },
+    {
+      "resolution_id": "local_4f61b9244d5f",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:25120000",
+        "grdc|GRDC:station:3649515",
+        "local_datasets|HIDROWEB:station:25120000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:25120000",
+      "external_source_key": "grdc|GRDC:station:3649515",
+      "station_names": [
+        "COL\u00d4NIA DOS ALEM\u00c3ES",
+        "COLONIA DOS ALEMAES"
+      ]
+    },
+    {
+      "resolution_id": "local_38f78cb976fb",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:33170000",
+        "grdc|GRDC:station:3650310",
+        "local_datasets|HIDROWEB:station:33170000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:33170000",
+      "external_source_key": "grdc|GRDC:station:3650310",
+      "station_names": [
+        "ESPERANTINA",
+        "ESPERANTINA"
+      ]
+    },
+    {
+      "resolution_id": "local_ceba66268569",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:33215000",
+        "grdc|GRDC:station:3650341",
+        "local_datasets|HIDROWEB:station:33215000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:33215000",
+      "external_source_key": "grdc|GRDC:station:3650341",
+      "station_names": [
+        "RIO CORDA II",
+        "RIO CORDA II"
+      ]
+    },
+    {
+      "resolution_id": "local_dcf9c46b4d3a",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:34060000",
+        "grdc|GRDC:station:3650125",
+        "local_datasets|HIDROWEB:station:34060000",
+        "local_datasets|ONS:station:F_34060000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:34060000",
+      "external_source_key": "grdc|GRDC:station:3650125",
+      "station_names": [
+        "RIBEIRO GONCALVES",
+        "RIBEIRO GON\u00c7ALVES"
+      ]
+    },
+    {
+      "resolution_id": "local_a3e800b71b06",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:35950000",
+        "grdc|GRDC:station:3650690",
+        "local_datasets|HIDROWEB:station:35950000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:35950000",
+      "external_source_key": "grdc|GRDC:station:3650690",
+      "station_names": [
+        "CRISTAIS",
+        "CRISTAIS"
+      ]
+    },
+    {
+      "resolution_id": "local_ca8700f50d93",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:38170000",
+        "grdc|GRDC:station:3650810",
+        "local_datasets|HIDROWEB:station:38170000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:38170000",
+      "external_source_key": "grdc|GRDC:station:3650810",
+      "station_names": [
+        "CEARA-MIRIM",
+        "CEAR\u00c1-MIRIM"
+      ]
+    },
+    {
+      "resolution_id": "local_59554a98691d",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:46360000",
+        "grdc|GRDC:station:3651807",
+        "local_datasets|HIDROWEB:station:46360000",
+        "local_datasets|ONS:station:F_46360000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:46360000",
+      "external_source_key": "grdc|GRDC:station:3651807",
+      "station_names": [
+        "MORPAR\u00c1",
+        "MORPARA"
+      ]
+    },
+    {
+      "resolution_id": "local_13f066dcee53",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:46902000",
+        "grdc|GRDC:station:3651678",
+        "local_datasets|HIDROWEB:station:46902000",
+        "local_datasets|ONS:station:F_46902000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:46902000",
+      "external_source_key": "grdc|GRDC:station:3651678",
+      "station_names": [
+        "BOQUEIR\u00c3O",
+        "BOQUEIRAO"
+      ]
+    },
+    {
+      "resolution_id": "local_c2eddbefd4a3",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:50080000",
+        "grdc|GRDC:station:3652010",
+        "local_datasets|HIDROWEB:station:50080000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:50080000",
+      "external_source_key": "grdc|GRDC:station:3652010",
+      "station_names": [
+        "SANTA ROSA DE LIMA",
+        "SANTA ROSA DE LIMA"
+      ]
+    },
+    {
+      "resolution_id": "local_bb9d91c1ab67",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:56983000",
+        "grdc|GRDC:station:3652075",
+        "local_datasets|HIDROWEB:station:56983000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:56983000",
+      "external_source_key": "grdc|GRDC:station:3652075",
+      "station_names": [
+        "DORES DE MANHUMIRIM",
+        "DORES DE MANHUMIRIM"
+      ]
+    },
+    {
+      "resolution_id": "local_ef05e881c059",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:59240000",
+        "grdc|GRDC:station:3653955",
+        "local_datasets|HIDROWEB:station:59240000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:59240000",
+      "external_source_key": "grdc|GRDC:station:3653955",
+      "station_names": [
+        "PARQUE RIBEIRA",
+        "PARQUE RIBEIRA"
+      ]
+    },
+    {
+      "resolution_id": "local_88bbb087802e",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:63950300",
+        "grdc|GRDC:station:3662040",
+        "local_datasets|HIDROWEB:station:63950300"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:63950300",
+      "external_source_key": "grdc|GRDC:station:3662040",
+      "station_names": [
+        "PASSAGEM RIBEIRAO LONTRA",
+        "PASSAGEM RIBEIR\u00c3O LONTRA"
+      ]
+    },
+    {
+      "resolution_id": "local_81bd4aa821b0",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:64717000",
+        "grdc|GRDC:station:3662080",
+        "local_datasets|HIDROWEB:station:64717000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:64717000",
+      "external_source_key": "grdc|GRDC:station:3662080",
+      "station_names": [
+        "NAVIRAI",
+        "NAVIRAI"
+      ]
+    },
+    {
+      "resolution_id": "local_80a36a0dda4e",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:67170000",
+        "grdc|GRDC:station:3667400",
+        "local_datasets|HIDROWEB:station:67170000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:67170000",
+      "external_source_key": "grdc|GRDC:station:3667400",
+      "station_names": [
+        "SAO CARLOS",
+        "S\u00c3O CARLOS"
+      ]
+    },
+    {
+      "resolution_id": "local_04cc546c767a",
+      "member_source_keys": [
+        "camels|CAMELS-BR:station:81530000",
+        "grdc|GRDC:station:3653180",
+        "local_datasets|HIDROWEB:station:81530000"
+      ],
+      "local_source_key": "local_datasets|HIDROWEB:station:81530000",
+      "external_source_key": "grdc|GRDC:station:3653180",
+      "station_names": [
+        "BARRA DO A\u00c7UNGUI",
+        "BARRA DO ACUNGUI"
+      ]
+    },
+    {
+      "resolution_id": "local_2007e6ea6213",
+      "member_source_keys": [
+        "camels|CAMELS-PE:station:PE_240103",
+        "grdc|GRDC:station:3922010",
+        "local_datasets|SENAMHI_PERU:station:240103"
+      ],
+      "local_source_key": "local_datasets|SENAMHI_PERU:station:240103",
+      "external_source_key": "grdc|GRDC:station:3922010",
+      "station_names": [
+        "TAMSHIYACU",
+        "TAMSHIYACU"
+      ]
+    }
+  ]
+}

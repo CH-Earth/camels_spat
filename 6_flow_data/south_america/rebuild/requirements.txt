@@ -1,0 +1,7 @@
+numpy
+pandas>=2
+scipy
+netCDF4
+geopandas
+pyogrio
+matplotlib

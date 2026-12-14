@@ -1,0 +1,10 @@
+{
+  "schema": "station_country_overrides_v1",
+  "overrides": {
+    "local_datasets|INA:station:8090": {
+      "country": "Argentina",
+      "previous_reported_country": "NO INFORMADO",
+      "basis": "User-confirmed country assignment, 2026-11-27; original INA inventory retained unchanged."
+    }
+  }
+}

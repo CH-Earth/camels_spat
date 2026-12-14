@@ -59,10 +59,10 @@ def prepare_flow_download_outputs(df,i,data_path,time='hourly'):
     # Get identifiers
     country = df.iloc[i].Country
     basin_id = df.iloc[i].Station_id
-    full_id = country + '_' + basin_id
+    full_id = df.iloc[i].get('site_id', country + '_' + basin_id)
     
     # Construct the paths
-    main_folder = Path(data_path) / 'basin_data' / (country + '_' + basin_id) / 'observations'
+    main_folder = Path(data_path) / 'basin_data' / full_id / 'observations'
     
     # Make the paths
     main_folder.mkdir(parents=True, exist_ok=True)

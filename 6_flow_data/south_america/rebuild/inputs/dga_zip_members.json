@@ -1,0 +1,1010 @@
+[
+  {
+    "member_id": 0,
+    "name": "AM006T0027344/nivel y caudal 2000.csv",
+    "rows": 224673,
+    "uncompressed_bytes": 13514487,
+    "crc32": "f7c353bc",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 1,
+    "name": "AM006T0027344/nivel y caudal 2001.csv",
+    "rows": 264314,
+    "uncompressed_bytes": 15839421,
+    "crc32": "24716664",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 2,
+    "name": "AM006T0027344/nivel y caudal 2002.csv",
+    "rows": 311419,
+    "uncompressed_bytes": 18537194,
+    "crc32": "6298892a",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 3,
+    "name": "AM006T0027344/nivel y caudal 2003.csv",
+    "rows": 380337,
+    "uncompressed_bytes": 22698175,
+    "crc32": "0c84a6d2",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 4,
+    "name": "AM006T0027344/nivel y caudal 2004.csv",
+    "rows": 570067,
+    "uncompressed_bytes": 33741944,
+    "crc32": "e1b67b36",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 5,
+    "name": "AM006T0027344/nivel y caudal 2005.csv",
+    "rows": 848900,
+    "uncompressed_bytes": 50236746,
+    "crc32": "99e7a852",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 6,
+    "name": "AM006T0027344/nivel y caudal 2006.csv",
+    "rows": 848900,
+    "uncompressed_bytes": 50236746,
+    "crc32": "99e7a852",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 7,
+    "name": "AM006T0027344/nivel y caudal 2007.csv",
+    "rows": 908242,
+    "uncompressed_bytes": 53780735,
+    "crc32": "9774a20f",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 8,
+    "name": "AM006T0027344/nivel y caudal 2008.csv",
+    "rows": 990531,
+    "uncompressed_bytes": 58561829,
+    "crc32": "919158a5",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 9,
+    "name": "AM006T0027344/nivel y caudal 2009.csv",
+    "rows": 953556,
+    "uncompressed_bytes": 56192906,
+    "crc32": "985e4492",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 10,
+    "name": "AM006T0027344/nivel y caudal 2010.csv",
+    "rows": 1051622,
+    "uncompressed_bytes": 62119079,
+    "crc32": "3e8f6e1c",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 11,
+    "name": "AM006T0027344/nivel y caudal 2011.csv",
+    "rows": 1111836,
+    "uncompressed_bytes": 65143955,
+    "crc32": "9027dbd3",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 12,
+    "name": "AM006T0027344/nivel y caudal 2012.csv",
+    "rows": 1396150,
+    "uncompressed_bytes": 82696464,
+    "crc32": "91ce6bc8",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 13,
+    "name": "AM006T0027344/nivel y caudal 2013.csv",
+    "rows": 1679291,
+    "uncompressed_bytes": 99737698,
+    "crc32": "a842f790",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 14,
+    "name": "AM006T0027344/nivel y caudal 2014 faltaba.csv",
+    "rows": 2094780,
+    "uncompressed_bytes": 121406418,
+    "crc32": "180cd100",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 15,
+    "name": "AM006T0027344/nivel y caudal 2014.csv",
+    "rows": 1803683,
+    "uncompressed_bytes": 105675255,
+    "crc32": "2c6f61c3",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 16,
+    "name": "AM006T0027344/nivel y caudal 2015.csv",
+    "rows": 2236341,
+    "uncompressed_bytes": 130432909,
+    "crc32": "82b6ee28",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 17,
+    "name": "AM006T0027344/nivel y caudal 2016.csv",
+    "rows": 2483516,
+    "uncompressed_bytes": 144409468,
+    "crc32": "939ab9af",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 18,
+    "name": "AM006T0027344/nivel y caudal 2017 01.csv",
+    "rows": 125962,
+    "uncompressed_bytes": 7553877,
+    "crc32": "eee3c3cb",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 19,
+    "name": "AM006T0027344/nivel y caudal 2017 02.csv",
+    "rows": 92113,
+    "uncompressed_bytes": 5556964,
+    "crc32": "2425fbce",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 20,
+    "name": "AM006T0027344/nivel y caudal 2017 03.csv",
+    "rows": 213071,
+    "uncompressed_bytes": 10876747,
+    "crc32": "dd67a475",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 21,
+    "name": "AM006T0027344/nivel y caudal 2017 04.csv",
+    "rows": 159215,
+    "uncompressed_bytes": 9706715,
+    "crc32": "a0155a09",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 22,
+    "name": "AM006T0027344/nivel y caudal 2017 05.csv",
+    "rows": 407724,
+    "uncompressed_bytes": 23783038,
+    "crc32": "9f5b46a9",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 23,
+    "name": "AM006T0027344/nivel y caudal 2017 06.csv",
+    "rows": 167080,
+    "uncompressed_bytes": 9993722,
+    "crc32": "22eb9143",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 24,
+    "name": "AM006T0027344/nivel y caudal 2017 07.csv",
+    "rows": 309403,
+    "uncompressed_bytes": 18451809,
+    "crc32": "c84db4c2",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 25,
+    "name": "AM006T0027344/nivel y caudal 2017 08.csv",
+    "rows": 498654,
+    "uncompressed_bytes": 29294051,
+    "crc32": "0aab9612",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 26,
+    "name": "AM006T0027344/nivel y caudal 2017 09.csv",
+    "rows": 175196,
+    "uncompressed_bytes": 9934225,
+    "crc32": "2e6b1951",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 27,
+    "name": "AM006T0027344/nivel y caudal 2017 10.csv",
+    "rows": 175118,
+    "uncompressed_bytes": 10483215,
+    "crc32": "89d2c8d2",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 28,
+    "name": "AM006T0027344/nivel y caudal 2017 11.csv",
+    "rows": 161957,
+    "uncompressed_bytes": 9446632,
+    "crc32": "b0f62d54",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 29,
+    "name": "AM006T0027344/nivel y caudal 2017 12.csv",
+    "rows": 197828,
+    "uncompressed_bytes": 11587268,
+    "crc32": "1676c00c",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 30,
+    "name": "AM006T0027344/nivel y caudal 2018 01.csv",
+    "rows": 135315,
+    "uncompressed_bytes": 8080330,
+    "crc32": "7e1ebbfd",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 31,
+    "name": "AM006T0027344/nivel y caudal 2018 02.csv",
+    "rows": 108408,
+    "uncompressed_bytes": 6379486,
+    "crc32": "dc0613dc",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 32,
+    "name": "AM006T0027344/nivel y caudal 2018 03.csv",
+    "rows": 299270,
+    "uncompressed_bytes": 15813783,
+    "crc32": "78e33471",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 33,
+    "name": "AM006T0027344/nivel y caudal 2018 04.csv",
+    "rows": 169729,
+    "uncompressed_bytes": 10328119,
+    "crc32": "9a6666cc",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 34,
+    "name": "AM006T0027344/nivel y caudal 2018 05.csv",
+    "rows": 472952,
+    "uncompressed_bytes": 27841773,
+    "crc32": "9e3d2cb8",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 35,
+    "name": "AM006T0027344/nivel y caudal 2018 06.csv",
+    "rows": 237255,
+    "uncompressed_bytes": 14177567,
+    "crc32": "7ebd50a4",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 36,
+    "name": "AM006T0027344/nivel y caudal 2018 07.csv",
+    "rows": 306423,
+    "uncompressed_bytes": 18200830,
+    "crc32": "fb5b2e26",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 37,
+    "name": "AM006T0027344/nivel y caudal 2018 08.csv",
+    "rows": 551731,
+    "uncompressed_bytes": 32469028,
+    "crc32": "c1ce83a6",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 38,
+    "name": "AM006T0027344/nivel y caudal 2018 09.csv",
+    "rows": 185310,
+    "uncompressed_bytes": 10776876,
+    "crc32": "54007fd4",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 39,
+    "name": "AM006T0027344/nivel y caudal 2018 10.csv",
+    "rows": 220068,
+    "uncompressed_bytes": 13016631,
+    "crc32": "06bf61d9",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 40,
+    "name": "AM006T0027344/nivel y caudal 2018 11.csv",
+    "rows": 211676,
+    "uncompressed_bytes": 12346298,
+    "crc32": "d7f50de6",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 41,
+    "name": "AM006T0027344/nivel y caudal 2018 12.csv",
+    "rows": 220029,
+    "uncompressed_bytes": 12782945,
+    "crc32": "b1d3a79a",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 42,
+    "name": "AM006T0027344/nivel y caudal 2019 01.csv",
+    "rows": 125849,
+    "uncompressed_bytes": 7480524,
+    "crc32": "89cb5152",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 43,
+    "name": "AM006T0027344/nivel y caudal 2019 02.csv",
+    "rows": 65136,
+    "uncompressed_bytes": 3981036,
+    "crc32": "ef440ca4",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 44,
+    "name": "AM006T0027344/nivel y caudal 2019 03.csv",
+    "rows": 223498,
+    "uncompressed_bytes": 12790087,
+    "crc32": "7fe83691",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 45,
+    "name": "AM006T0027344/nivel y caudal 2019 04.csv",
+    "rows": 184361,
+    "uncompressed_bytes": 11274325,
+    "crc32": "1bd6b30d",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 46,
+    "name": "AM006T0027344/nivel y caudal 2019 05.csv",
+    "rows": 501706,
+    "uncompressed_bytes": 29826678,
+    "crc32": "1ce5aa43",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 47,
+    "name": "AM006T0027344/nivel y caudal 2019 06.csv",
+    "rows": 237131,
+    "uncompressed_bytes": 14197304,
+    "crc32": "c589a387",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 48,
+    "name": "AM006T0027344/nivel y caudal 2019 07.csv",
+    "rows": 352015,
+    "uncompressed_bytes": 20943439,
+    "crc32": "8c98560e",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 49,
+    "name": "AM006T0027344/nivel y caudal 2019 08.csv",
+    "rows": 567459,
+    "uncompressed_bytes": 33682860,
+    "crc32": "cd300f6b",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 50,
+    "name": "AM006T0027344/nivel y caudal 2019 09.csv",
+    "rows": 160231,
+    "uncompressed_bytes": 9467222,
+    "crc32": "2dfc4171",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 51,
+    "name": "AM006T0027344/nivel y caudal 2019 10.csv",
+    "rows": 239853,
+    "uncompressed_bytes": 14160766,
+    "crc32": "865439a6",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 52,
+    "name": "AM006T0027344/nivel y caudal 2019 11.csv",
+    "rows": 217271,
+    "uncompressed_bytes": 12475344,
+    "crc32": "de89d539",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 53,
+    "name": "AM006T0027344/nivel y caudal 2019 12.csv",
+    "rows": 256511,
+    "uncompressed_bytes": 15129549,
+    "crc32": "842f30f1",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 54,
+    "name": "AM006T0027344/nivel y caudal 2020 01.csv",
+    "rows": 125502,
+    "uncompressed_bytes": 7432504,
+    "crc32": "bd37d993",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 55,
+    "name": "AM006T0027344/nivel y caudal 2020 02.csv",
+    "rows": 91193,
+    "uncompressed_bytes": 5591139,
+    "crc32": "f84309f0",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 56,
+    "name": "AM006T0027344/nivel y caudal 2020 03.csv",
+    "rows": 212098,
+    "uncompressed_bytes": 12629094,
+    "crc32": "22049921",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 57,
+    "name": "AM006T0027344/nivel y caudal 2020 04.csv",
+    "rows": 218049,
+    "uncompressed_bytes": 13324716,
+    "crc32": "66857788",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 58,
+    "name": "AM006T0027344/nivel y caudal 2020 05.csv",
+    "rows": 573630,
+    "uncompressed_bytes": 34377623,
+    "crc32": "f2e49f48",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 59,
+    "name": "AM006T0027344/nivel y caudal 2020 06.csv",
+    "rows": 274030,
+    "uncompressed_bytes": 16350039,
+    "crc32": "3c776ae5",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 60,
+    "name": "AM006T0027344/nivel y caudal 2020 07.csv",
+    "rows": 418265,
+    "uncompressed_bytes": 24981317,
+    "crc32": "138dae2b",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 61,
+    "name": "AM006T0027344/nivel y caudal 2020 08.csv",
+    "rows": 828575,
+    "uncompressed_bytes": 49262297,
+    "crc32": "ef98e1cf",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 62,
+    "name": "AM006T0027344/nivel y caudal 2020 09.csv",
+    "rows": 171816,
+    "uncompressed_bytes": 10200386,
+    "crc32": "966c30d4",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 63,
+    "name": "AM006T0027344/nivel y caudal 2020 10.csv",
+    "rows": 310504,
+    "uncompressed_bytes": 18168738,
+    "crc32": "fe9bcdbe",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 64,
+    "name": "AM006T0027344/nivel y caudal 2020 11.csv",
+    "rows": 284473,
+    "uncompressed_bytes": 16404489,
+    "crc32": "de194d65",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 65,
+    "name": "AM006T0027344/nivel y caudal 2020 12.csv",
+    "rows": 365512,
+    "uncompressed_bytes": 21630940,
+    "crc32": "6470ee54",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 66,
+    "name": "AM006T0027344/nivel y caudal 2021 01.csv",
+    "rows": 212862,
+    "uncompressed_bytes": 12425770,
+    "crc32": "1de2d12a",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 67,
+    "name": "AM006T0027344/nivel y caudal 2021 02.csv",
+    "rows": 118737,
+    "uncompressed_bytes": 7202656,
+    "crc32": "7414e0d4",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 68,
+    "name": "AM006T0027344/nivel y caudal 2021 03.csv",
+    "rows": 258294,
+    "uncompressed_bytes": 15581015,
+    "crc32": "814ae956",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 69,
+    "name": "AM006T0027344/nivel y caudal 2021 04.csv",
+    "rows": 365954,
+    "uncompressed_bytes": 22058790,
+    "crc32": "8a8bb84a",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 70,
+    "name": "AM006T0027344/nivel y caudal 2021 05.csv",
+    "rows": 665834,
+    "uncompressed_bytes": 39801352,
+    "crc32": "73258480",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 71,
+    "name": "AM006T0027344/nivel y caudal 2021 06.csv",
+    "rows": 299134,
+    "uncompressed_bytes": 17830671,
+    "crc32": "93017ce1",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 72,
+    "name": "AM006T0027344/nivel y caudal 2021 07.csv",
+    "rows": 500102,
+    "uncompressed_bytes": 29722194,
+    "crc32": "b04077ff",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 73,
+    "name": "AM006T0027344/nivel y caudal 2021 08.csv",
+    "rows": 998959,
+    "uncompressed_bytes": 59297120,
+    "crc32": "e4c30cd6",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 74,
+    "name": "AM006T0027344/nivel y caudal 2021 09.csv",
+    "rows": 255867,
+    "uncompressed_bytes": 15071702,
+    "crc32": "62ae18af",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 75,
+    "name": "AM006T0027344/nivel y caudal 2021 10.csv",
+    "rows": 391988,
+    "uncompressed_bytes": 22653512,
+    "crc32": "c9ca8147",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 76,
+    "name": "AM006T0027344/nivel y caudal 2021 11.csv",
+    "rows": 357233,
+    "uncompressed_bytes": 20676224,
+    "crc32": "1a0e8a3a",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 77,
+    "name": "AM006T0027344/nivel y caudal 2021 12.csv",
+    "rows": 405113,
+    "uncompressed_bytes": 24070302,
+    "crc32": "3edb512e",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 78,
+    "name": "AM006T0027344/nivel y caudal 2022 01.csv",
+    "rows": 338444,
+    "uncompressed_bytes": 19838373,
+    "crc32": "f1e653d0",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 79,
+    "name": "AM006T0027344/nivel y caudal 2022 02.csv",
+    "rows": 151261,
+    "uncompressed_bytes": 9212064,
+    "crc32": "3dfc5bc3",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 80,
+    "name": "AM006T0027344/nivel y caudal 2022 03.csv",
+    "rows": 274933,
+    "uncompressed_bytes": 16562589,
+    "crc32": "0bd1dfba",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 81,
+    "name": "AM006T0027344/nivel y caudal 2022 04.csv",
+    "rows": 436698,
+    "uncompressed_bytes": 26209462,
+    "crc32": "de0a2c78",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 82,
+    "name": "AM006T0027344/nivel y caudal 2022 05.csv",
+    "rows": 805390,
+    "uncompressed_bytes": 47895362,
+    "crc32": "38836904",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 83,
+    "name": "AM006T0027344/nivel y caudal 2022 06.csv",
+    "rows": 323548,
+    "uncompressed_bytes": 19380215,
+    "crc32": "e0abb0c1",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 84,
+    "name": "AM006T0027344/nivel y caudal 2022 07.csv",
+    "rows": 751704,
+    "uncompressed_bytes": 44442257,
+    "crc32": "659cc072",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 85,
+    "name": "AM006T0027344/nivel y caudal 2022 08.csv",
+    "rows": 1391349,
+    "uncompressed_bytes": 82116995,
+    "crc32": "421d2366",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 86,
+    "name": "AM006T0027344/nivel y caudal 2022 09.csv",
+    "rows": 476448,
+    "uncompressed_bytes": 27255496,
+    "crc32": "d8058b7f",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 87,
+    "name": "AM006T0027344/nivel y caudal 2022 10.csv",
+    "rows": 502561,
+    "uncompressed_bytes": 29090588,
+    "crc32": "c91a9ce4",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 88,
+    "name": "AM006T0027344/nivel y caudal 2022 11.csv",
+    "rows": 553155,
+    "uncompressed_bytes": 31480489,
+    "crc32": "71d23686",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 89,
+    "name": "AM006T0027344/nivel y caudal 2022 12.csv",
+    "rows": 589606,
+    "uncompressed_bytes": 34671379,
+    "crc32": "ea975eea",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 90,
+    "name": "AM006T0027344/nivel y caudal 2023 01.csv",
+    "rows": 483123,
+    "uncompressed_bytes": 27707413,
+    "crc32": "6b95b758",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 91,
+    "name": "AM006T0027344/nivel y caudal 2023 02.csv",
+    "rows": 185904,
+    "uncompressed_bytes": 11313901,
+    "crc32": "f7867891",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 92,
+    "name": "AM006T0027344/nivel y caudal 2023 03.csv",
+    "rows": 397417,
+    "uncompressed_bytes": 23954094,
+    "crc32": "1da8a084",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 93,
+    "name": "AM006T0027344/nivel y caudal 2023 04.csv",
+    "rows": 561640,
+    "uncompressed_bytes": 33500756,
+    "crc32": "f00f8ff0",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 94,
+    "name": "AM006T0027344/nivel y caudal 2023 05.csv",
+    "rows": 832602,
+    "uncompressed_bytes": 48903784,
+    "crc32": "a0b5416b",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 95,
+    "name": "AM006T0027344/nivel y caudal 2023 06.csv",
+    "rows": 342630,
+    "uncompressed_bytes": 20126145,
+    "crc32": "92f73eac",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 96,
+    "name": "AM006T0027344/nivel y caudal 2023 07.csv",
+    "rows": 993714,
+    "uncompressed_bytes": 58294559,
+    "crc32": "20b4e740",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 97,
+    "name": "AM006T0027344/nivel y caudal 2023 08.csv",
+    "rows": 1528852,
+    "uncompressed_bytes": 90234100,
+    "crc32": "9ee27000",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 98,
+    "name": "AM006T0027344/nivel y caudal 2023 09.csv",
+    "rows": 888283,
+    "uncompressed_bytes": 46803395,
+    "crc32": "966d8ce9",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 99,
+    "name": "AM006T0027344/nivel y caudal 2023 10.csv",
+    "rows": 769939,
+    "uncompressed_bytes": 44790224,
+    "crc32": "6a3cd197",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 100,
+    "name": "AM006T0027344/nivel y caudal 2023 11.csv",
+    "rows": 857202,
+    "uncompressed_bytes": 46518655,
+    "crc32": "4b9f6ada",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 101,
+    "name": "AM006T0027344/nivel y caudal 2023 12.csv",
+    "rows": 821865,
+    "uncompressed_bytes": 48077142,
+    "crc32": "a8625200",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 102,
+    "name": "AM006T0027344/nivel y caudal 2024 01.csv",
+    "rows": 489995,
+    "uncompressed_bytes": 28162422,
+    "crc32": "4154285f",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 103,
+    "name": "AM006T0027344/nivel y caudal 2024 02.csv",
+    "rows": 287159,
+    "uncompressed_bytes": 17047641,
+    "crc32": "f0bdc00a",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 104,
+    "name": "AM006T0027344/nivel y caudal 2024 03.csv",
+    "rows": 405183,
+    "uncompressed_bytes": 24201272,
+    "crc32": "52329492",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 105,
+    "name": "AM006T0027344/nivel y caudal 2024 04.csv",
+    "rows": 745675,
+    "uncompressed_bytes": 43614052,
+    "crc32": "5bdc9428",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 106,
+    "name": "AM006T0027344/nivel y caudal 2024 05.csv",
+    "rows": 835227,
+    "uncompressed_bytes": 48280407,
+    "crc32": "a13b1725",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 107,
+    "name": "AM006T0027344/nivel y caudal 2024 06.csv",
+    "rows": 370078,
+    "uncompressed_bytes": 21813921,
+    "crc32": "bbac1b10",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 108,
+    "name": "AM006T0027344/nivel y caudal 2024 07.csv",
+    "rows": 1096158,
+    "uncompressed_bytes": 65141951,
+    "crc32": "d72a05ee",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 109,
+    "name": "AM006T0027344/nivel y caudal 2024 08.csv",
+    "rows": 1567048,
+    "uncompressed_bytes": 92709695,
+    "crc32": "ae803a0a",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 110,
+    "name": "AM006T0027344/nivel y caudal 2024 09.csv",
+    "rows": 1085700,
+    "uncompressed_bytes": 58261067,
+    "crc32": "5db31b32",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 111,
+    "name": "AM006T0027344/nivel y caudal 2024 10.csv",
+    "rows": 862519,
+    "uncompressed_bytes": 50238430,
+    "crc32": "d53122b6",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 112,
+    "name": "AM006T0027344/nivel y caudal 2024 11.csv",
+    "rows": 1002003,
+    "uncompressed_bytes": 54248457,
+    "crc32": "40e30059",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 113,
+    "name": "AM006T0027344/nivel y caudal 2024 12.csv",
+    "rows": 842738,
+    "uncompressed_bytes": 49276548,
+    "crc32": "dfbcda1f",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 114,
+    "name": "AM006T0027344/nivel y caudal 2025 01.csv",
+    "rows": 475061,
+    "uncompressed_bytes": 27446157,
+    "crc32": "8841a029",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 115,
+    "name": "AM006T0027344/nivel y caudal 2025 02.csv",
+    "rows": 362826,
+    "uncompressed_bytes": 21037685,
+    "crc32": "16487405",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 116,
+    "name": "AM006T0027344/nivel y caudal 2025 03.csv",
+    "rows": 422521,
+    "uncompressed_bytes": 24776306,
+    "crc32": "9587ee5e",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 117,
+    "name": "AM006T0027344/nivel y caudal 2025 04.csv",
+    "rows": 820404,
+    "uncompressed_bytes": 48174346,
+    "crc32": "b53189c5",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 118,
+    "name": "AM006T0027344/nivel y caudal 2025 05.csv",
+    "rows": 885316,
+    "uncompressed_bytes": 51708881,
+    "crc32": "d9a1b1c0",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 119,
+    "name": "AM006T0027344/nivel y caudal 2025 06.csv",
+    "rows": 370947,
+    "uncompressed_bytes": 21988876,
+    "crc32": "70194629",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 120,
+    "name": "AM006T0027344/nivel y caudal 2025 07.csv",
+    "rows": 1186402,
+    "uncompressed_bytes": 70103730,
+    "crc32": "dd29c5a3",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 121,
+    "name": "AM006T0027344/nivel y caudal 2025 08.csv",
+    "rows": 1685525,
+    "uncompressed_bytes": 99228299,
+    "crc32": "5f68fd04",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 122,
+    "name": "AM006T0027344/nivel y caudal 2025 09.csv",
+    "rows": 1086571,
+    "uncompressed_bytes": 58410401,
+    "crc32": "283f98f1",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 123,
+    "name": "AM006T0027344/nivel y caudal 2025 10.csv",
+    "rows": 883156,
+    "uncompressed_bytes": 51362855,
+    "crc32": "cd667254",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 124,
+    "name": "AM006T0027344/nivel y caudal 2025 11.csv",
+    "rows": 995795,
+    "uncompressed_bytes": 53823126,
+    "crc32": "baa48f28",
+    "crc_checked_on_full_read": true
+  },
+  {
+    "member_id": 125,
+    "name": "AM006T0027344/nivel y caudal 2025 12.csv",
+    "rows": 881177,
+    "uncompressed_bytes": 51198531,
+    "crc32": "e157da1d",
+    "crc_checked_on_full_read": true
+  }
+]

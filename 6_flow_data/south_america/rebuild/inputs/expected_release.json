@@ -1,0 +1,436 @@
+{
+  "version": "v4",
+  "release_date": "2026-12-07",
+  "source_assessment_date": "2026-12-03",
+  "source_release_manifest_sha256": "9f5d7af314976ea58591d2a8534cf594bac08dd13a7f30f658e59a559513fd39",
+  "counts": {
+    "daily": 7166,
+    "subdaily": 4074,
+    "unique_outlets": 8574
+  },
+  "station_columns": {
+    "daily": 55,
+    "subdaily": 55
+  },
+  "source_membership_fingerprints": {
+    "daily": "428a70dea943b9e145cc8cc88ac050598f0fa4ef3483097aaa6398e40756d1ec",
+    "subdaily": "8d4e70b2b24a1813211567ee6a7a28e99e721a760685dc63c481e5f947b3ae31"
+  },
+  "manual_decisions": [
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "73500080"
+      ],
+      "right": [
+        "ONS",
+        "R_RIUHMO"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "51490000"
+      ],
+      "right": [
+        "ONS",
+        "R_PGUCV"
+      ],
+      "decision": "merge",
+      "main": [
+        "ONS",
+        "R_PGUCV"
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "58099000"
+      ],
+      "right": [
+        "ONS",
+        "R_PBSTAB"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "CR2",
+        "08333003"
+      ],
+      "right": [
+        "DGA",
+        "08333003"
+      ],
+      "decision": "merge",
+      "main": [
+        "CR2",
+        "08333003"
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "61065001"
+      ],
+      "right": [
+        "ONS",
+        "R_GRITUT"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "73200000"
+      ],
+      "right": [
+        "ONS",
+        "R_RIITÁ"
+      ],
+      "decision": "merge",
+      "main": [
+        "ONS",
+        "R_RIITÁ"
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "58097000"
+      ],
+      "right": [
+        "ONS",
+        "R_PBSTAB"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "ANA_PERU",
+        "392"
+      ],
+      "right": [
+        "SENAMHI_PERU",
+        "203501"
+      ],
+      "decision": "merge",
+      "main": [
+        "ANA_PERU",
+        "392"
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "54950000"
+      ],
+      "right": [
+        "ONS",
+        "R_JEUITP"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "ANA_PERU",
+        "1881"
+      ],
+      "right": [
+        "ONS",
+        "F_15299999"
+      ],
+      "decision": "merge",
+      "main": [
+        "ANA_PERU",
+        "1881"
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "86460000"
+      ],
+      "right": [
+        "ONS",
+        "R_JIUHMC"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "INA",
+        "9"
+      ],
+      "right": [
+        "SNIH",
+        "13446"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "INA",
+        "67"
+      ],
+      "right": [
+        "SNIH",
+        "13857"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "64725000"
+      ],
+      "right": [
+        "ONS",
+        "F_64725000"
+      ],
+      "decision": "merge",
+      "main": [
+        "HIDROWEB",
+        "64725000"
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "INA",
+        "19"
+      ],
+      "right": [
+        "SNIH",
+        "13805"
+      ],
+      "decision": "merge",
+      "main": [
+        "SNIH",
+        "13805"
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "58630001"
+      ],
+      "right": [
+        "ONS",
+        "R_PBANTA"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "29700000"
+      ],
+      "right": [
+        "ONS",
+        "R_TOTUCU"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "INA",
+        "79"
+      ],
+      "right": [
+        "SNIH",
+        "13061"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "58630002"
+      ],
+      "right": [
+        "ONS",
+        "R_PBANTA"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "75550000"
+      ],
+      "right": [
+        "INA",
+        "67"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "HIDROWEB",
+        "75550000"
+      ],
+      "right": [
+        "SNIH",
+        "13857"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    },
+    {
+      "timestep": "daily",
+      "left": [
+        "ANA_PERU",
+        "748"
+      ],
+      "right": [
+        "SENAMHI_PERU",
+        "47E0F2D4"
+      ],
+      "decision": "merge",
+      "main": [
+        "ANA_PERU",
+        "748"
+      ]
+    },
+    {
+      "timestep": "subdaily",
+      "left": [
+        "HIDROWEB",
+        "75550000"
+      ],
+      "right": [
+        "INA",
+        "67"
+      ],
+      "decision": "keep_separate",
+      "main": [
+        "",
+        ""
+      ]
+    }
+  ],
+  "selected_products": {
+    "daily": [
+      [
+        "AR_13805",
+        "ae8701e47a6cbf946cf147e5"
+      ],
+      [
+        "BR_64725000",
+        "efe0d1cc8413b1d2730ea490"
+      ],
+      [
+        "BR_R_PGUCV",
+        "595d9f53fffecc36cfdd1598"
+      ],
+      [
+        "BR_R_RIITÁ",
+        "e27a9dcb716f231f8da14869"
+      ],
+      [
+        "CL_08333003",
+        "66d58a5f72135898c6c5bfc2"
+      ],
+      [
+        "PE_1881",
+        "7040008ddf93f1616e8c863d"
+      ],
+      [
+        "PE_392",
+        "48cad5be07c36b4dcb835358"
+      ],
+      [
+        "PE_748",
+        "94635b0220242e51691e0795"
+      ]
+    ],
+    "subdaily": []
+  },
+  "products": {
+    "daily": 10150,
+    "subdaily": 4305
+  },
+  "selection_counts": {
+    "1980_2019_at_least_20": 2996,
+    "1990_2019_more_than_20": 2692
+  },
+  "v3_unchanged": true,
+  "basic_outlet_semantic_sha256": "484278830b06aa80dbd6b4dd406a7b14e61d09405e292f90106ad414b3fc63b1"
+}

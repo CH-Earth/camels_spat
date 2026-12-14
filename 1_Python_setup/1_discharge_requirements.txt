@@ -1,0 +1,10 @@
+# South America curation, discharge transformations, and their regression tests.
+numpy
+pandas>=2
+scipy
+netCDF4
+xarray
+requests
+geopandas
+pyogrio
+matplotlib

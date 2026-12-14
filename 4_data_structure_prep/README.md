@@ -1,6 +1,16 @@
 # Data structure preparation
 Prepares the metadata file and the destination file structure where the CAMELS-spat data will go.
 
+For South America discharge, run `python 4_data_structure_prep/1_prepare_south_america_metadata.py`
+from the repository root after the independent discharge rebuild has completed.
+The command reads the rebuilt station/product catalogues at the configured
+release path, preserves separate daily/subdaily providers, and leaves unknown
+time zones and missing-hour counts blank. `Station_id` and `site_id` retain the
+canonical outlet identifier. It does not reuse the original USA/Canada inputs.
+Then run `python 6_flow_data/run_south_america.py stations` to place the actual
+products under `basin_data/<site_id>/observations/`, with one index per station.
+See `../6_flow_data/south_america/README.md` for the complete migration map.
+
 ## Prepare metadata file
 We'll track high-level info during the data preparation process in a single metadata file, stored as `.csv`. See table for descriptions.
 
@@ -32,4 +42,4 @@ outlet locations are added to the metadata file during basin delineation steps.
 ## Data structure prep
 Creates an output folder structure. Copies reference shape to destination folder and stores reference shape area in the metadata file if a reference shape is available. Also updates station and outlet locations for the Canadian WSC2022 basins.
 
-## Define 
+## Define

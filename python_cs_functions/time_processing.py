@@ -114,7 +114,7 @@ def fill_data_gaps_on_integration_bounds(df, data='data', center_window=True):
                     df.at[time,data] = df[prev_time_mask][prev_data_mask].iloc[-1][data]
                 elif any(next_data_mask):
                     # Copy the closest value from the next hour into this position
-                    df.at[time,data] = df[next_time_mask][next_data_mask].iloc[-1][data]
+                    df.at[time,data] = df[next_time_mask][next_data_mask].iloc[0][data]
                 else:
                     # do nothing: we don't have observations from either the previous or the next hour, so we'll leave this empty
                     continue # to next row in the dataframe
@@ -133,7 +133,13 @@ def resample_arbitrary_flux_observations_to_hourly(df, data='data', center_windo
     # keep_tmp_col  - flag to keep temporary columns (useful for debugging; default False, i.e. don't keep)
     
     # Copy the input dataframe so we don't change it outside this function
-    df = df.copy()
+    df = df.copy().sort_index()
+    if df.empty:
+        raise ValueError('Hourly resampling requires at least one timestamp.')
+    if not isinstance(df.index, pd.DatetimeIndex) or df.index.hasnans:
+        raise ValueError('Hourly resampling requires valid datetime timestamps.')
+    if not df.index.is_unique:
+        raise ValueError('Resolve repeated timestamps in the provider reader before hourly resampling.')
     
     # Ensure we have values at every half hour, so that resampling works properly
     half_hour_start = df.index[0].ceil('30min') # round up to the nearest half hour, so that we can safely interpolate
@@ -142,9 +148,9 @@ def resample_arbitrary_flux_observations_to_hourly(df, data='data', center_windo
                                                                                  #    with both center_window settings
     
     # Insert the new times into the old dataframe
-    df['is_obs'] = 1 # Add a new column that flags the original observations, so we know what was interpolated later on
+    df['is_obs'] = df[data].notna().astype(int) # Missing source rows are not observations.
     tmp_df = pd.DataFrame(index=half_hour_times) # automatically puts in NaNs for data
-    df = pd.concat([df,tmp_df], axis=1) # automatically gives us NaNs in places where we don't have 'data' values
+    df = pd.concat([df,tmp_df], axis=1, sort=True) # automatically gives us NaNs in places where we don't have 'data' values
     
     # Attempt to fill gaps on the left-hand and right-hand side of the integration windows, where gaps longer than 1h exist
     #  between actual observed values. We don't want to use interpolated values here because they might be too far off reality
@@ -181,11 +187,11 @@ def resample_arbitrary_flux_observations_to_hourly(df, data='data', center_windo
         #  Because pandas.resample() operates on whole hours, it will with this new index therefore be working with the
         #  data from 11.30-12.30, even though the new index would list times between 12.00-13.00. One extra benefit of
         #  this is that the resampled data will automatically be associated with the correct mid-point time (e.g. 12.00).
-        df_H     = df.shift(freq='30min').resample('1H', closed='left').sum()
-        df_H_RHS = df.shift(freq='30min').resample('1H', closed='right').sum() # This is solely to check if we have an obs at
+        df_H     = df.shift(freq='30min').resample('1h', closed='left').sum(min_count=1)
+        df_H_RHS = df.shift(freq='30min').resample('1h', closed='right').sum(min_count=1) # This is solely to check if we have an obs at
     else:                                                                      #  the right edge of the summing interval
-        df_H     = df.resample('1H').sum()
-        df_H_RHS = df.resample('1H', closed='right').sum()
+        df_H     = df.resample('1h').sum(min_count=1)
+        df_H_RHS = df.resample('1h', closed='right').sum(min_count=1)
         
     # Convert volume back into flux
     df_H[data] = df_H['volume_between_now_and_next'] / 3600
@@ -199,8 +205,10 @@ def resample_arbitrary_flux_observations_to_hourly(df, data='data', center_windo
     df_H.loc[df_H['based_on_obs'] == 0, data] = np.nan
     
     # Remove the values in the dataframe that are for timesteps before we have obs, or after obs have ended
-    df_H = df_H[df_H.index >= df.index[0]]
-    df_H = df_H[df_H.index <= df.index[-1]]
+    half_window = pd.Timedelta(minutes=30) if center_window else pd.Timedelta(0)
+    left_bounds = df_H.index - half_window
+    right_bounds = left_bounds + pd.Timedelta(hours=1)
+    df_H = df_H[(left_bounds >= df.index[0]) & (right_bounds <= df.index[-1])]
     
     # Account for ICE data values
     # < TO DO: needs to come earlier than here >
@@ -926,4 +934,3 @@ def add_time_bnds(file, dataset=[], timezone=[]):
         old_history = getattr(f,hist_var)
         hist = f'{old_history} {new_history}'
         f.setncattr(hist_var,hist)
-        

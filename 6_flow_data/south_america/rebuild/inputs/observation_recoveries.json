@@ -1,0 +1,24 @@
+[
+  {
+    "source_station_key": "local_datasets|IDEAM:station:23177040",
+    "original_path": "IDEAM/streamflow_bulk_snapshot/Q_23177040_daily_mean.csv",
+    "product": "bulk_daily_mean",
+    "file": "inputs/observation_recoveries/d6d278ba378a35c13a09b89e.csv.gz",
+    "date_column": "timestamp",
+    "value_column": "discharge_m3_s",
+    "normalized": true,
+    "sha256": "f240bdeef88528057bf4e696add35400db55d723cbe4358bf5c2e266adb1111a",
+    "reason": "Original provider packaging file missing or empty; genuine downloaded observation copy retained"
+  },
+  {
+    "source_station_key": "local_datasets|INAMHI:station:H0338",
+    "original_path": "INAMHI/streamflow/Q_H0338_daily_mean_from_annuals.csv",
+    "product": "daily_mean_from_annuals",
+    "file": "inputs/observation_recoveries/INAMHI_Q_H0338_daily_mean.csv",
+    "date_column": "date",
+    "value_column": "discharge_m3_s",
+    "normalized": false,
+    "sha256": "18315177623d054054c3695b2ff1771f965e57846d9a479d248441b247030669",
+    "reason": "Original provider packaging file missing or empty; genuine downloaded observation copy retained"
+  }
+]

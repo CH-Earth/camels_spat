@@ -1,7 +1,60 @@
-# Byte-compiled / optimized / DLL files
+# Python caches and local test output
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
 
 # Jupyter Notebook
-.ipynb_checkpoints
+.ipynb_checkpoints/
+
+# Local operating-system files and generated environments
+.DS_Store
+.venv/
+.venvs/
+venv/
+env/
+.conda/
+/camels-spat-env/
+/camels-spat-*-env/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+!.env.template
+.merit
+.hydroshare
+.cdsapirc
+.netrc
+.aws/
+
+# Generated data, independent releases, and working folders.
+# These normally live beside this Git repository; also exclude them if a
+# local configuration places them inside it. Keep source inputs and fixtures
+# under 6_flow_data/south_america/rebuild/inputs/ and tests/ trackable.
+/ALL_RAW_DATA_CAMELS_SPAT_SA_Q/
+/processing_data/
+/camels-spat-data/
+/basin_data/
+/temp/
+/backups/
+/release/
+/v4/
+/v4_rebuilt/
+/.v4_rebuild_work/
+
+# Downloads and release archives accidentally placed at the code root
+/*.zip
+/*.tar
+/*.tar.gz
+/*.7z
+
+# Processing scratch files and cluster logs
+*.part
+*.tmp
+*.log
+slurm_logs/
+forcing_check_logs/

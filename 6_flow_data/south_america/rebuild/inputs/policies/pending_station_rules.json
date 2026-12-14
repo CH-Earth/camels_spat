@@ -1,0 +1,23 @@
+{
+  "status": "Applied to the station catalogue",
+  "recorded_date": "2026-11-10",
+  "rules": [
+    {
+      "id": "source_coordinates_required_before_availability",
+      "user_rule": "Require valid primary source latitude/longitude at step 2, before availability and duplicates. Matching pairs do not waive this requirement.",
+      "examples": [
+        "Pichinde",
+        "Paso Chiguire"
+      ],
+      "status": "applied",
+      "applied_date": "2026-11-10"
+    },
+    {
+      "id": "cr2_dga_source_preference",
+      "user_rule": "If CR2 and DGA have the same station, prefer CR2 if the record period is the same. If DGA has more data than CR2, use DGA.",
+      "applies_after": "Station identity is established; this preference is not a duplicate-matching rule",
+      "status": "applied"
+    }
+  ],
+  "applied_date": "2026-11-10"
+}

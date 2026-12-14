@@ -1,0 +1,16 @@
+{
+  "version": "source_coordinates_before_availability_and_cr2_dga_v2",
+  "remove_missing_coordinates_without_matching_pair": false,
+  "coordinates_include_original_gauge_inventory_alternatives": false,
+  "published_delineation_outlets_are_not_independent_gauge_coordinates": true,
+  "matching_pair": "Matching pairs do not waive step-2 source-coordinate eligibility",
+  "cr2_dga_preference": "More valid distinct measured dates takes priority; prefer CR2 on equal data and identical first/last valid dates; other period ties keep existing date ranking",
+  "manual_main_choices_preserved": true,
+  "coordinate_eligibility_stage": 2,
+  "source_primary_coordinates_required": true,
+  "matching_pair_does_not_waive_coordinate_requirement": true,
+  "coordinate_alternatives_preserved_for_review": true,
+  "ons_hidroweb_preference": "More valid distinct measured dates wins",
+  "ina_snih_preference": "More valid distinct measured dates wins",
+  "same_country_source_preference": "More valid distinct measured dates wins; existing tie-breaks and CR2/DGA equal-period preference retained"
+}
